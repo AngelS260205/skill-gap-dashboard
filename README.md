@@ -32,7 +32,3 @@ The dashboard opens in your browser at http://localhost:8501.
 - `skill_trends.csv`: month, skill, job_postings
 
 `students` and `student_skills` are linked by `student_id`. `student_skills`, `job_skills` and `skill_trends` are linked by `skill`.
-
-## Deploy
-
-Push the whole folder (including the 4 CSV files) to GitHub, then create an app on Streamlit Community Cloud and select `app.py`.
