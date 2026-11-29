@@ -1,0 +1,2109 @@
+student_id,department,batch_year,semester,cgpa,target_role
+S00001,Computer Science,2023,8,7.67,Data Scientist
+S00002,Computer Science,2023,7,6.01,Software Developer
+S00003,Computer Science,2023,5,7.39,Software Developer
+S00004,Computer Science,2023,7,8.1,Software Developer
+S00005,Computer Science,2023,5,7.21,Software Developer
+S00006,Computer Science,2023,8,6.37,Software Developer
+S00007,Computer Science,2023,7,5.0,Software Developer
+S00008,Computer Science,2023,8,7.5,Software Developer
+S00009,Computer Science,2023,5,7.22,Software Developer
+S00010,Computer Science,2023,6,9.43,Software Developer
+S00011,Computer Science,2023,6,8.61,Software Developer
+S00012,Computer Science,2023,6,7.45,Software Developer
+S00013,Computer Science,2023,8,6.53,Software Developer
+S00014,Computer Science,2023,7,7.4,Software Developer
+S00015,Computer Science,2023,8,6.23,Software Developer
+S00016,Computer Science,2023,6,7.22,Data Scientist
+S00017,Computer Science,2023,5,7.38,Software Developer
+S00018,Computer Science,2023,8,7.71,Software Developer
+S00019,Computer Science,2023,5,6.79,Software Developer
+S00020,Computer Science,2023,7,7.77,Software Developer
+S00021,Computer Science,2023,6,7.69,Software Developer
+S00022,Computer Science,2023,8,6.79,Software Developer
+S00023,Computer Science,2023,8,8.13,Software Developer
+S00024,Computer Science,2023,6,6.66,Software Developer
+S00025,Computer Science,2023,6,6.16,Software Developer
+S00026,Computer Science,2023,7,8.11,Data Scientist
+S00027,Computer Science,2023,8,6.74,Software Developer
+S00028,Computer Science,2023,8,5.76,Software Developer
+S00029,Computer Science,2023,5,7.76,Data Scientist
+S00030,Computer Science,2023,6,6.29,Data Scientist
+S00031,Computer Science,2023,5,8.3,Data Scientist
+S00032,Computer Science,2023,8,6.96,Data Scientist
+S00033,Computer Science,2023,6,7.96,Software Developer
+S00034,Computer Science,2023,8,6.88,Software Developer
+S00035,Computer Science,2023,5,6.94,Software Developer
+S00036,Computer Science,2023,8,8.47,Software Developer
+S00037,Computer Science,2023,5,7.51,Software Developer
+S00038,Computer Science,2023,5,6.99,Data Scientist
+S00039,Computer Science,2023,5,7.95,Data Scientist
+S00040,Computer Science,2023,8,6.69,Software Developer
+S00041,Computer Science,2023,7,6.65,Data Scientist
+S00042,Computer Science,2023,6,8.33,Software Developer
+S00043,Computer Science,2023,5,9.11,Data Scientist
+S00044,Computer Science,2023,7,8.29,Software Developer
+S00045,Computer Science,2023,7,7.4,Data Scientist
+S00046,Computer Science,2023,8,7.27,Software Developer
+S00047,Computer Science,2023,7,7.07,Data Scientist
+S00048,Computer Science,2023,6,8.12,Software Developer
+S00049,Computer Science,2023,7,7.89,Data Scientist
+S00050,Computer Science,2023,5,8.45,Software Developer
+S00051,Computer Science,2023,5,6.78,Data Scientist
+S00052,Computer Science,2023,8,7.15,Data Scientist
+S00053,Computer Science,2023,5,8.07,Data Scientist
+S00054,Computer Science,2023,6,8.3,Data Scientist
+S00055,Computer Science,2023,6,6.2,Software Developer
+S00056,Computer Science,2023,5,8.22,Software Developer
+S00057,Computer Science,2023,8,8.04,Software Developer
+S00058,Computer Science,2023,5,6.69,Data Scientist
+S00059,Computer Science,2023,7,7.46,Software Developer
+S00060,Computer Science,2023,5,6.71,Software Developer
+S00061,Computer Science,2023,8,7.98,Software Developer
+S00062,Computer Science,2023,5,8.04,Data Scientist
+S00063,Computer Science,2023,6,6.81,Software Developer
+S00064,Computer Science,2023,6,8.86,Software Developer
+S00065,Computer Science,2023,7,7.5,Software Developer
+S00066,Computer Science,2023,8,6.82,Software Developer
+S00067,Computer Science,2023,8,8.32,Data Scientist
+S00068,Computer Science,2023,6,7.2,Software Developer
+S00069,Computer Science,2023,8,7.15,Software Developer
+S00070,Computer Science,2023,7,6.65,Data Scientist
+S00071,Computer Science,2023,6,7.9,Software Developer
+S00072,Computer Science,2023,5,7.53,Software Developer
+S00073,Computer Science,2023,8,7.01,Software Developer
+S00074,Computer Science,2023,7,8.3,Data Scientist
+S00075,Computer Science,2023,8,7.32,Software Developer
+S00076,Computer Science,2023,6,7.5,Data Scientist
+S00077,Computer Science,2023,6,7.35,Data Scientist
+S00078,Computer Science,2023,6,7.19,Data Scientist
+S00079,Computer Science,2023,5,8.16,Software Developer
+S00080,Computer Science,2023,6,7.52,Software Developer
+S00081,Computer Science,2023,5,9.16,Software Developer
+S00082,Computer Science,2023,6,7.36,Software Developer
+S00083,Computer Science,2023,8,7.06,Software Developer
+S00084,Computer Science,2023,8,7.1,Software Developer
+S00085,Computer Science,2023,7,6.11,Data Scientist
+S00086,Computer Science,2023,8,7.99,Data Scientist
+S00087,Computer Science,2023,6,6.63,Software Developer
+S00088,Computer Science,2023,6,6.0,Data Scientist
+S00089,Computer Science,2023,6,8.48,Software Developer
+S00090,Computer Science,2023,6,8.02,Software Developer
+S00091,Computer Science,2023,8,7.01,Software Developer
+S00092,Computer Science,2023,6,6.79,Data Scientist
+S00093,Computer Science,2023,5,7.66,Software Developer
+S00094,Computer Science,2023,6,7.38,Software Developer
+S00095,Computer Science,2023,6,6.64,Software Developer
+S00096,Computer Science,2023,8,7.24,Data Scientist
+S00097,Computer Science,2023,5,7.84,Software Developer
+S00098,Computer Science,2023,8,7.91,Software Developer
+S00099,Computer Science,2023,6,7.65,Data Scientist
+S00100,Computer Science,2023,5,7.25,Software Developer
+S00101,Computer Science,2023,8,7.36,Software Developer
+S00102,Computer Science,2023,8,6.26,Software Developer
+S00103,Computer Science,2023,6,9.1,Software Developer
+S00104,Computer Science,2023,7,7.58,Data Scientist
+S00105,Computer Science,2023,6,9.0,Software Developer
+S00106,Computer Science,2023,5,8.17,Software Developer
+S00107,Computer Science,2023,6,5.71,Software Developer
+S00108,Computer Science,2023,5,8.12,Software Developer
+S00109,Computer Science,2023,6,8.6,Data Scientist
+S00110,Computer Science,2023,5,6.1,Data Scientist
+S00111,Computer Science,2023,6,7.14,Software Developer
+S00112,Computer Science,2023,5,7.07,Data Scientist
+S00113,Data Science,2023,7,7.52,Data Scientist
+S00114,Data Science,2023,8,8.43,Data Scientist
+S00115,Data Science,2023,5,6.99,Data Analyst
+S00116,Data Science,2023,8,7.19,Data Analyst
+S00117,Data Science,2023,5,5.95,Data Scientist
+S00118,Data Science,2023,6,6.94,Data Scientist
+S00119,Data Science,2023,8,8.65,Data Scientist
+S00120,Data Science,2023,5,8.03,Data Scientist
+S00121,Data Science,2023,5,7.79,Data Analyst
+S00122,Data Science,2023,7,7.35,Data Scientist
+S00123,Data Science,2023,6,7.42,Data Scientist
+S00124,Data Science,2023,8,6.16,Data Scientist
+S00125,Data Science,2023,5,8.24,Data Scientist
+S00126,Data Science,2023,5,7.64,Data Analyst
+S00127,Data Science,2023,7,8.37,Data Analyst
+S00128,Data Science,2023,7,7.41,Data Scientist
+S00129,Data Science,2023,6,7.32,Data Analyst
+S00130,Data Science,2023,6,6.35,Data Analyst
+S00131,Data Science,2023,5,7.1,Data Scientist
+S00132,Data Science,2023,5,5.62,Data Scientist
+S00133,Data Science,2023,6,7.04,Data Scientist
+S00134,Data Science,2023,7,8.1,Data Scientist
+S00135,Data Science,2023,5,5.65,Data Analyst
+S00136,Data Science,2023,7,6.75,Data Analyst
+S00137,Data Science,2023,7,5.93,Data Scientist
+S00138,Data Science,2023,7,8.26,Data Analyst
+S00139,Data Science,2023,5,8.35,Data Scientist
+S00140,Data Science,2023,6,7.64,Data Analyst
+S00141,Data Science,2023,7,8.54,Data Scientist
+S00142,Data Science,2023,7,7.95,Data Analyst
+S00143,Data Science,2023,7,5.78,Data Scientist
+S00144,Data Science,2023,5,6.44,Data Scientist
+S00145,Data Science,2023,8,7.77,Data Analyst
+S00146,Data Science,2023,7,5.94,Data Scientist
+S00147,Data Science,2023,5,8.46,Data Scientist
+S00148,Data Science,2023,7,6.55,Data Analyst
+S00149,Data Science,2023,7,5.86,Data Analyst
+S00150,Data Science,2023,8,7.81,Data Analyst
+S00151,Data Science,2023,5,5.88,Data Scientist
+S00152,Data Science,2023,7,8.98,Data Analyst
+S00153,Data Science,2023,5,6.92,Data Scientist
+S00154,Data Science,2023,7,8.24,Data Scientist
+S00155,Data Science,2023,5,7.94,Data Analyst
+S00156,Data Science,2023,8,6.92,Data Scientist
+S00157,Data Science,2023,8,7.58,Data Scientist
+S00158,Data Science,2023,8,6.96,Data Scientist
+S00159,Data Science,2023,8,8.61,Data Analyst
+S00160,Data Science,2023,6,8.29,Data Scientist
+S00161,Data Science,2023,8,8.18,Data Scientist
+S00162,Data Science,2023,6,7.99,Data Analyst
+S00163,Data Science,2023,6,8.15,Data Scientist
+S00164,Data Science,2023,6,5.74,Data Scientist
+S00165,Data Science,2023,6,7.14,Data Scientist
+S00166,Data Science,2023,6,6.03,Data Scientist
+S00167,Data Science,2023,5,8.2,Data Analyst
+S00168,Data Science,2023,8,7.41,Data Scientist
+S00169,Data Science,2023,7,8.51,Data Scientist
+S00170,Data Science,2023,8,7.8,Data Scientist
+S00171,Data Science,2023,7,7.5,Data Analyst
+S00172,Data Science,2023,7,6.09,Data Analyst
+S00173,Data Science,2023,5,7.66,Data Scientist
+S00174,Data Science,2023,5,7.91,Data Scientist
+S00175,Data Science,2023,8,8.55,Data Analyst
+S00176,Data Science,2023,7,6.15,Data Analyst
+S00177,Data Science,2023,5,7.28,Data Scientist
+S00178,Data Science,2023,6,7.69,Data Scientist
+S00179,Data Science,2023,6,6.73,Data Analyst
+S00180,Data Science,2023,6,8.96,Data Analyst
+S00181,Data Science,2023,7,6.87,Data Scientist
+S00182,Data Science,2023,5,6.4,Data Analyst
+S00183,Data Science,2023,7,6.11,Data Analyst
+S00184,Data Science,2023,5,6.4,Data Scientist
+S00185,Data Science,2023,6,6.89,Data Scientist
+S00186,Data Science,2023,8,6.17,Data Scientist
+S00187,Data Science,2023,5,6.82,Data Analyst
+S00188,Data Science,2023,8,7.81,Data Scientist
+S00189,Data Science,2023,6,7.29,Data Analyst
+S00190,Data Science,2023,8,6.31,Data Scientist
+S00191,Data Science,2023,6,7.89,Data Scientist
+S00192,Data Science,2023,5,7.39,Data Scientist
+S00193,Data Science,2023,8,8.52,Data Scientist
+S00194,Data Science,2023,8,7.54,Data Analyst
+S00195,Data Science,2023,8,7.95,Data Scientist
+S00196,Data Science,2023,5,7.44,Data Scientist
+S00197,Data Science,2023,7,6.64,Data Scientist
+S00198,Data Science,2023,8,7.07,Data Scientist
+S00199,Data Science,2023,6,6.45,Data Analyst
+S00200,Electronics,2023,5,8.02,Software Developer
+S00201,Electronics,2023,8,9.1,Core Engineer
+S00202,Electronics,2023,8,7.43,Core Engineer
+S00203,Electronics,2023,7,7.65,Core Engineer
+S00204,Electronics,2023,8,7.47,Software Developer
+S00205,Electronics,2023,7,5.89,Core Engineer
+S00206,Electronics,2023,8,5.83,Core Engineer
+S00207,Electronics,2023,6,6.64,Software Developer
+S00208,Electronics,2023,5,8.71,Core Engineer
+S00209,Electronics,2023,7,7.25,Core Engineer
+S00210,Electronics,2023,5,7.75,Core Engineer
+S00211,Electronics,2023,7,7.75,Core Engineer
+S00212,Electronics,2023,8,8.69,Core Engineer
+S00213,Electronics,2023,6,7.74,Core Engineer
+S00214,Electronics,2023,5,7.57,Core Engineer
+S00215,Electronics,2023,8,6.77,Core Engineer
+S00216,Electronics,2023,8,5.75,Core Engineer
+S00217,Electronics,2023,8,6.51,Core Engineer
+S00218,Electronics,2023,7,8.6,Core Engineer
+S00219,Electronics,2023,6,8.16,Core Engineer
+S00220,Electronics,2023,5,6.94,Core Engineer
+S00221,Electronics,2023,6,7.9,Core Engineer
+S00222,Electronics,2023,7,7.11,Core Engineer
+S00223,Electronics,2023,7,8.87,Core Engineer
+S00224,Electronics,2023,8,8.35,Core Engineer
+S00225,Electronics,2023,7,7.56,Software Developer
+S00226,Electronics,2023,5,8.12,Core Engineer
+S00227,Electronics,2023,8,7.86,Core Engineer
+S00228,Electronics,2023,8,9.17,Core Engineer
+S00229,Electronics,2023,8,6.48,Core Engineer
+S00230,Electronics,2023,5,7.1,Core Engineer
+S00231,Electronics,2023,6,7.25,Core Engineer
+S00232,Electronics,2023,5,7.15,Core Engineer
+S00233,Electronics,2023,6,7.03,Core Engineer
+S00234,Electronics,2023,8,8.33,Core Engineer
+S00235,Electronics,2023,6,8.54,Core Engineer
+S00236,Electronics,2023,7,7.16,Core Engineer
+S00237,Electronics,2023,8,7.5,Core Engineer
+S00238,Electronics,2023,5,7.8,Core Engineer
+S00239,Electronics,2023,8,7.22,Core Engineer
+S00240,Electronics,2023,6,9.02,Core Engineer
+S00241,Electronics,2023,5,6.85,Core Engineer
+S00242,Electronics,2023,7,6.32,Core Engineer
+S00243,Electronics,2023,6,7.02,Core Engineer
+S00244,Electronics,2023,8,6.92,Core Engineer
+S00245,Electronics,2023,8,7.94,Core Engineer
+S00246,Electronics,2023,5,7.11,Core Engineer
+S00247,Electronics,2023,8,7.21,Software Developer
+S00248,Electronics,2023,8,7.38,Software Developer
+S00249,Electronics,2023,5,7.42,Core Engineer
+S00250,Electronics,2023,5,5.92,Core Engineer
+S00251,Electronics,2023,5,7.06,Core Engineer
+S00252,Electronics,2023,8,6.49,Core Engineer
+S00253,Electronics,2023,8,6.81,Core Engineer
+S00254,Electronics,2023,8,7.15,Core Engineer
+S00255,Electronics,2023,7,5.92,Core Engineer
+S00256,Electronics,2023,7,7.59,Core Engineer
+S00257,Electronics,2023,8,7.41,Core Engineer
+S00258,Electronics,2023,8,6.23,Core Engineer
+S00259,Electronics,2023,7,8.35,Core Engineer
+S00260,Electronics,2023,7,8.19,Core Engineer
+S00261,Electronics,2023,7,8.34,Core Engineer
+S00262,Electronics,2023,6,6.1,Core Engineer
+S00263,Electronics,2023,7,7.24,Core Engineer
+S00264,Electronics,2023,8,9.06,Core Engineer
+S00265,Electronics,2023,8,7.21,Core Engineer
+S00266,Electronics,2023,7,6.73,Core Engineer
+S00267,Electronics,2023,7,7.98,Core Engineer
+S00268,Electronics,2023,7,8.14,Core Engineer
+S00269,Electronics,2023,8,9.29,Core Engineer
+S00270,Electronics,2023,8,6.5,Core Engineer
+S00271,Mechanical,2023,6,5.47,Core Engineer
+S00272,Mechanical,2023,7,6.39,Core Engineer
+S00273,Mechanical,2023,8,6.76,Core Engineer
+S00274,Mechanical,2023,6,6.12,Core Engineer
+S00275,Mechanical,2023,5,7.91,Core Engineer
+S00276,Mechanical,2023,5,7.03,Core Engineer
+S00277,Mechanical,2023,8,8.52,Core Engineer
+S00278,Mechanical,2023,5,6.34,Core Engineer
+S00279,Mechanical,2023,8,7.62,Core Engineer
+S00280,Mechanical,2023,6,8.44,Core Engineer
+S00281,Mechanical,2023,5,7.29,Core Engineer
+S00282,Mechanical,2023,8,7.77,Core Engineer
+S00283,Mechanical,2023,7,7.91,Core Engineer
+S00284,Mechanical,2023,6,7.0,Core Engineer
+S00285,Mechanical,2023,8,7.97,Core Engineer
+S00286,Mechanical,2023,8,8.98,Core Engineer
+S00287,Mechanical,2023,6,7.54,Core Engineer
+S00288,Mechanical,2023,7,6.42,Core Engineer
+S00289,Mechanical,2023,7,7.2,Core Engineer
+S00290,Mechanical,2023,8,6.43,Core Engineer
+S00291,Mechanical,2023,7,7.23,Core Engineer
+S00292,Mechanical,2023,5,7.56,Core Engineer
+S00293,Mechanical,2023,7,8.38,Core Engineer
+S00294,Mechanical,2023,6,8.01,Core Engineer
+S00295,Mechanical,2023,8,7.02,Core Engineer
+S00296,Mechanical,2023,8,8.67,Core Engineer
+S00297,Mechanical,2023,7,6.99,Core Engineer
+S00298,Mechanical,2023,8,7.46,Core Engineer
+S00299,Mechanical,2023,7,7.24,Core Engineer
+S00300,Mechanical,2023,7,7.89,Core Engineer
+S00301,Mechanical,2023,5,7.08,Core Engineer
+S00302,Mechanical,2023,7,8.44,Core Engineer
+S00303,Mechanical,2023,7,6.94,Core Engineer
+S00304,Mechanical,2023,7,8.71,Core Engineer
+S00305,Mechanical,2023,5,7.92,Core Engineer
+S00306,Mechanical,2023,5,9.21,Core Engineer
+S00307,Mechanical,2023,6,9.0,Core Engineer
+S00308,Mechanical,2023,6,7.73,Core Engineer
+S00309,Mechanical,2023,6,6.8,Core Engineer
+S00310,Mechanical,2023,6,7.76,Core Engineer
+S00311,Mechanical,2023,5,6.74,Core Engineer
+S00312,Mechanical,2023,7,6.99,Core Engineer
+S00313,Mechanical,2023,5,7.81,Core Engineer
+S00314,Mechanical,2023,5,7.68,Core Engineer
+S00315,Mechanical,2023,8,7.23,Core Engineer
+S00316,Mechanical,2023,6,6.72,Core Engineer
+S00317,Mechanical,2023,7,8.21,Core Engineer
+S00318,Mechanical,2023,8,5.0,Core Engineer
+S00319,Mechanical,2023,5,7.04,Core Engineer
+S00320,Mechanical,2023,6,7.61,Core Engineer
+S00321,Mechanical,2023,5,7.2,Core Engineer
+S00322,Mechanical,2023,6,6.3,Core Engineer
+S00323,Mechanical,2023,6,5.92,Core Engineer
+S00324,Mechanical,2023,5,7.89,Core Engineer
+S00325,Mechanical,2023,5,8.22,Core Engineer
+S00326,Mechanical,2023,6,7.8,Core Engineer
+S00327,Business Admin,2023,7,7.22,Data Analyst
+S00328,Business Admin,2023,7,7.19,Data Analyst
+S00329,Business Admin,2023,7,7.61,Business Analyst
+S00330,Business Admin,2023,6,6.92,Business Analyst
+S00331,Business Admin,2023,8,6.83,Data Analyst
+S00332,Business Admin,2023,7,6.38,Business Analyst
+S00333,Business Admin,2023,5,8.28,Business Analyst
+S00334,Business Admin,2023,7,7.22,Business Analyst
+S00335,Business Admin,2023,5,7.49,Business Analyst
+S00336,Business Admin,2023,5,7.33,Data Analyst
+S00337,Business Admin,2023,5,8.12,Business Analyst
+S00338,Business Admin,2023,8,6.37,Data Analyst
+S00339,Business Admin,2023,7,6.69,Business Analyst
+S00340,Business Admin,2023,8,6.18,Data Analyst
+S00341,Business Admin,2023,8,7.8,Business Analyst
+S00342,Business Admin,2023,6,8.63,Business Analyst
+S00343,Business Admin,2023,7,5.97,Data Analyst
+S00344,Business Admin,2023,8,8.2,Data Analyst
+S00345,Business Admin,2023,8,8.06,Business Analyst
+S00346,Business Admin,2023,7,7.35,Business Analyst
+S00347,Business Admin,2023,5,6.96,Business Analyst
+S00348,Business Admin,2023,6,6.93,Data Analyst
+S00349,Business Admin,2023,8,8.52,Data Analyst
+S00350,Business Admin,2023,7,5.53,Data Analyst
+S00351,Business Admin,2023,6,7.08,Business Analyst
+S00352,Business Admin,2023,6,9.23,Business Analyst
+S00353,Business Admin,2023,5,6.98,Data Analyst
+S00354,Business Admin,2023,7,7.42,Data Analyst
+S00355,Business Admin,2023,7,7.18,Business Analyst
+S00356,Business Admin,2023,5,5.75,Business Analyst
+S00357,Business Admin,2023,6,7.63,Data Analyst
+S00358,Business Admin,2023,5,6.97,Data Analyst
+S00359,Business Admin,2023,5,6.71,Business Analyst
+S00360,Business Admin,2023,7,6.82,Business Analyst
+S00361,Business Admin,2023,6,7.83,Business Analyst
+S00362,Business Admin,2023,7,8.36,Business Analyst
+S00363,Business Admin,2023,8,7.65,Business Analyst
+S00364,Business Admin,2023,7,7.33,Data Analyst
+S00365,Business Admin,2023,6,6.74,Business Analyst
+S00366,Business Admin,2023,8,6.81,Business Analyst
+S00367,Business Admin,2023,6,6.5,Business Analyst
+S00368,Business Admin,2023,5,6.15,Business Analyst
+S00369,Business Admin,2023,7,8.13,Business Analyst
+S00370,Business Admin,2023,6,6.5,Data Analyst
+S00371,Business Admin,2023,8,7.62,Business Analyst
+S00372,Business Admin,2023,8,6.85,Business Analyst
+S00373,Business Admin,2023,6,6.54,Business Analyst
+S00374,Business Admin,2023,8,7.07,Business Analyst
+S00375,Business Admin,2023,7,6.55,Business Analyst
+S00376,Business Admin,2023,5,7.68,Business Analyst
+S00377,Business Admin,2023,6,6.4,Data Analyst
+S00378,Business Admin,2023,7,7.76,Business Analyst
+S00379,Business Admin,2023,6,7.86,Business Analyst
+S00380,Business Admin,2023,6,7.68,Data Analyst
+S00381,Business Admin,2023,6,9.37,Business Analyst
+S00382,Business Admin,2023,7,7.65,Business Analyst
+S00383,Business Admin,2023,7,6.68,Business Analyst
+S00384,Business Admin,2023,6,5.54,Business Analyst
+S00385,Business Admin,2023,8,6.77,Business Analyst
+S00386,Business Admin,2023,6,7.36,Business Analyst
+S00387,Business Admin,2023,8,8.87,Business Analyst
+S00388,Business Admin,2023,6,7.19,Data Analyst
+S00389,Business Admin,2023,7,8.75,Business Analyst
+S00390,Business Admin,2023,6,6.63,Business Analyst
+S00391,Business Admin,2023,6,7.44,Business Analyst
+S00392,Business Admin,2023,7,7.58,Business Analyst
+S00393,Business Admin,2023,5,5.93,Business Analyst
+S00394,Business Admin,2023,7,7.14,Business Analyst
+S00395,Business Admin,2023,6,6.48,Business Analyst
+S00396,Business Admin,2023,5,7.3,Business Analyst
+S00397,Business Admin,2023,6,6.05,Business Analyst
+S00398,Business Admin,2023,5,6.17,Business Analyst
+S00399,Business Admin,2023,5,8.02,Data Analyst
+S00400,Business Admin,2023,7,8.06,Data Analyst
+S00401,Business Admin,2023,7,8.46,Business Analyst
+S00402,Business Admin,2023,7,6.9,Data Analyst
+S00403,Business Admin,2023,6,6.06,Business Analyst
+S00404,Business Admin,2023,6,7.9,Business Analyst
+S00405,Business Admin,2023,8,8.01,Business Analyst
+S00406,Business Admin,2023,5,5.41,Data Analyst
+S00407,Business Admin,2023,7,8.01,Business Analyst
+S00408,Business Admin,2023,8,6.5,Business Analyst
+S00409,Business Admin,2023,7,7.48,Data Analyst
+S00410,Business Admin,2023,5,8.1,Data Analyst
+S00411,Business Admin,2023,8,6.7,Data Analyst
+S00412,Business Admin,2023,6,9.41,Data Analyst
+S00413,Business Admin,2023,8,5.88,Business Analyst
+S00414,Business Admin,2023,6,6.88,Data Analyst
+S00415,Business Admin,2023,6,7.99,Business Analyst
+S00416,Business Admin,2023,6,8.42,Data Analyst
+S00417,Business Admin,2023,8,7.81,Data Analyst
+S00418,Business Admin,2023,5,8.26,Data Analyst
+S00419,Business Admin,2023,5,5.95,Business Analyst
+S00420,Business Admin,2023,5,7.7,Business Analyst
+S00421,Business Admin,2023,6,7.49,Business Analyst
+S00422,Business Admin,2023,8,6.34,Business Analyst
+S00423,Business Admin,2023,7,7.37,Data Analyst
+S00424,Business Admin,2023,7,7.32,Business Analyst
+S00425,Business Admin,2023,7,7.29,Business Analyst
+S00426,Business Admin,2023,6,8.31,Business Analyst
+S00427,Commerce,2023,8,8.12,Business Analyst
+S00428,Commerce,2023,8,8.12,Business Analyst
+S00429,Commerce,2023,5,7.48,Business Analyst
+S00430,Commerce,2023,5,7.8,Business Analyst
+S00431,Commerce,2023,7,5.51,Business Analyst
+S00432,Commerce,2023,6,6.6,Business Analyst
+S00433,Commerce,2023,7,7.85,Data Analyst
+S00434,Commerce,2023,7,7.1,Business Analyst
+S00435,Commerce,2023,7,7.85,Data Analyst
+S00436,Commerce,2023,8,8.26,Data Analyst
+S00437,Commerce,2023,6,7.61,Business Analyst
+S00438,Commerce,2023,8,7.83,Business Analyst
+S00439,Commerce,2023,5,6.58,Business Analyst
+S00440,Commerce,2023,6,8.07,Data Analyst
+S00441,Commerce,2023,5,7.28,Data Analyst
+S00442,Commerce,2023,5,8.64,Business Analyst
+S00443,Commerce,2023,7,6.37,Business Analyst
+S00444,Commerce,2023,7,6.89,Business Analyst
+S00445,Commerce,2023,8,7.64,Business Analyst
+S00446,Commerce,2023,5,6.15,Business Analyst
+S00447,Commerce,2023,7,7.34,Data Analyst
+S00448,Commerce,2023,7,6.99,Business Analyst
+S00449,Commerce,2023,8,6.98,Business Analyst
+S00450,Commerce,2023,6,6.65,Data Analyst
+S00451,Commerce,2023,7,8.67,Business Analyst
+S00452,Commerce,2023,7,8.43,Business Analyst
+S00453,Commerce,2023,6,6.74,Data Analyst
+S00454,Commerce,2023,5,7.16,Business Analyst
+S00455,Commerce,2023,8,8.05,Business Analyst
+S00456,Commerce,2023,7,8.5,Business Analyst
+S00457,Commerce,2023,5,5.95,Business Analyst
+S00458,Commerce,2023,8,8.23,Data Analyst
+S00459,Commerce,2023,7,6.21,Business Analyst
+S00460,Commerce,2023,8,7.62,Business Analyst
+S00461,Commerce,2023,5,5.8,Business Analyst
+S00462,Commerce,2023,7,7.5,Business Analyst
+S00463,Commerce,2023,5,7.16,Business Analyst
+S00464,Commerce,2023,8,7.46,Data Analyst
+S00465,Commerce,2023,8,6.8,Business Analyst
+S00466,Commerce,2023,7,7.95,Business Analyst
+S00467,Commerce,2023,6,7.41,Business Analyst
+S00468,Commerce,2023,7,6.71,Data Analyst
+S00469,Commerce,2023,8,7.5,Business Analyst
+S00470,Commerce,2023,7,5.37,Business Analyst
+S00471,Commerce,2023,5,6.07,Data Analyst
+S00472,Commerce,2023,6,7.41,Data Analyst
+S00473,Commerce,2023,8,6.22,Business Analyst
+S00474,Commerce,2023,8,6.36,Business Analyst
+S00475,Commerce,2023,8,7.74,Data Analyst
+S00476,Commerce,2023,8,7.25,Business Analyst
+S00477,Commerce,2023,5,7.09,Business Analyst
+S00478,Commerce,2023,8,6.63,Business Analyst
+S00479,Commerce,2023,6,6.2,Business Analyst
+S00480,Commerce,2023,6,7.11,Business Analyst
+S00481,Commerce,2023,7,7.95,Business Analyst
+S00482,Commerce,2023,8,8.27,Business Analyst
+S00483,Commerce,2023,7,6.67,Business Analyst
+S00484,Commerce,2023,6,6.68,Business Analyst
+S00485,Commerce,2023,6,7.09,Business Analyst
+S00486,Commerce,2023,7,7.17,Business Analyst
+S00487,Commerce,2023,6,7.22,Business Analyst
+S00488,Commerce,2023,6,6.64,Business Analyst
+S00489,Commerce,2023,7,6.56,Business Analyst
+S00490,Commerce,2023,8,6.5,Business Analyst
+S00491,Commerce,2023,7,5.9,Business Analyst
+S00492,Commerce,2023,8,7.2,Data Analyst
+S00493,Commerce,2023,8,6.59,Business Analyst
+S00494,Commerce,2023,6,7.95,Business Analyst
+S00495,Commerce,2023,8,7.64,Business Analyst
+S00496,Commerce,2023,7,7.7,Business Analyst
+S00497,Commerce,2023,7,6.4,Business Analyst
+S00498,Commerce,2023,5,5.48,Business Analyst
+S00499,Commerce,2023,6,6.62,Business Analyst
+S00500,Commerce,2023,7,7.29,Data Analyst
+S00501,Commerce,2023,8,8.46,Business Analyst
+S00502,Commerce,2023,8,7.49,Data Analyst
+S00503,Commerce,2023,8,7.73,Data Analyst
+S00504,Commerce,2023,6,6.96,Business Analyst
+S00505,Commerce,2023,5,6.4,Business Analyst
+S00506,Commerce,2023,7,7.52,Business Analyst
+S00507,Commerce,2023,6,7.86,Data Analyst
+S00508,Commerce,2023,5,6.75,Business Analyst
+S00509,Commerce,2023,6,7.84,Business Analyst
+S00510,Commerce,2023,8,8.15,Business Analyst
+S00511,Commerce,2023,8,7.42,Business Analyst
+S00512,Commerce,2023,7,7.54,Data Analyst
+S00513,Commerce,2023,5,6.16,Business Analyst
+S00514,Commerce,2023,8,7.85,Business Analyst
+S00515,Commerce,2023,5,6.85,Data Analyst
+S00516,Commerce,2023,6,6.78,Business Analyst
+S00517,Commerce,2023,8,5.11,Business Analyst
+S00518,Commerce,2023,8,7.44,Business Analyst
+S00519,Commerce,2023,5,7.74,Business Analyst
+S00520,Commerce,2023,8,6.8,Data Analyst
+S00521,Commerce,2023,7,7.9,Business Analyst
+S00522,Computer Science,2024,7,6.64,Software Developer
+S00523,Computer Science,2024,6,7.44,Software Developer
+S00524,Computer Science,2024,8,8.41,Data Scientist
+S00525,Computer Science,2024,8,6.94,Data Scientist
+S00526,Computer Science,2024,5,7.73,Software Developer
+S00527,Computer Science,2024,5,5.78,Software Developer
+S00528,Computer Science,2024,6,8.6,Software Developer
+S00529,Computer Science,2024,6,7.83,Software Developer
+S00530,Computer Science,2024,5,8.3,Software Developer
+S00531,Computer Science,2024,8,7.31,Software Developer
+S00532,Computer Science,2024,8,8.14,Software Developer
+S00533,Computer Science,2024,6,10.0,Data Scientist
+S00534,Computer Science,2024,7,8.37,Data Scientist
+S00535,Computer Science,2024,6,6.8,Software Developer
+S00536,Computer Science,2024,5,7.2,Software Developer
+S00537,Computer Science,2024,7,9.47,Data Scientist
+S00538,Computer Science,2024,5,7.95,Software Developer
+S00539,Computer Science,2024,6,6.59,Software Developer
+S00540,Computer Science,2024,5,5.93,Software Developer
+S00541,Computer Science,2024,6,7.46,Data Scientist
+S00542,Computer Science,2024,5,6.51,Software Developer
+S00543,Computer Science,2024,6,8.41,Software Developer
+S00544,Computer Science,2024,6,6.73,Software Developer
+S00545,Computer Science,2024,5,8.42,Data Scientist
+S00546,Computer Science,2024,7,6.5,Software Developer
+S00547,Computer Science,2024,5,7.5,Software Developer
+S00548,Computer Science,2024,5,8.04,Software Developer
+S00549,Computer Science,2024,5,6.87,Software Developer
+S00550,Computer Science,2024,5,7.92,Data Scientist
+S00551,Computer Science,2024,8,7.56,Data Scientist
+S00552,Computer Science,2024,6,7.84,Data Scientist
+S00553,Computer Science,2024,5,7.68,Software Developer
+S00554,Computer Science,2024,8,8.09,Software Developer
+S00555,Computer Science,2024,6,7.27,Data Scientist
+S00556,Computer Science,2024,8,7.0,Software Developer
+S00557,Computer Science,2024,6,6.71,Software Developer
+S00558,Computer Science,2024,7,7.36,Data Scientist
+S00559,Computer Science,2024,8,7.13,Data Scientist
+S00560,Computer Science,2024,7,8.28,Software Developer
+S00561,Computer Science,2024,7,6.23,Software Developer
+S00562,Computer Science,2024,7,7.36,Data Scientist
+S00563,Computer Science,2024,7,6.53,Software Developer
+S00564,Computer Science,2024,5,8.26,Data Scientist
+S00565,Computer Science,2024,6,5.88,Software Developer
+S00566,Computer Science,2024,6,6.85,Data Scientist
+S00567,Computer Science,2024,5,7.66,Software Developer
+S00568,Computer Science,2024,8,6.47,Software Developer
+S00569,Computer Science,2024,6,7.96,Data Scientist
+S00570,Computer Science,2024,7,9.04,Software Developer
+S00571,Computer Science,2024,7,8.27,Software Developer
+S00572,Computer Science,2024,6,5.98,Software Developer
+S00573,Computer Science,2024,7,7.06,Data Scientist
+S00574,Computer Science,2024,7,5.78,Software Developer
+S00575,Computer Science,2024,8,6.75,Data Scientist
+S00576,Computer Science,2024,5,8.11,Software Developer
+S00577,Computer Science,2024,6,8.17,Data Scientist
+S00578,Computer Science,2024,8,8.37,Software Developer
+S00579,Computer Science,2024,7,7.47,Software Developer
+S00580,Computer Science,2024,8,8.06,Software Developer
+S00581,Computer Science,2024,7,5.33,Data Scientist
+S00582,Computer Science,2024,5,7.32,Software Developer
+S00583,Computer Science,2024,5,9.02,Software Developer
+S00584,Computer Science,2024,7,8.07,Software Developer
+S00585,Computer Science,2024,8,7.18,Software Developer
+S00586,Computer Science,2024,7,6.86,Software Developer
+S00587,Computer Science,2024,5,7.83,Software Developer
+S00588,Computer Science,2024,8,7.36,Software Developer
+S00589,Computer Science,2024,6,6.82,Software Developer
+S00590,Computer Science,2024,5,7.33,Software Developer
+S00591,Computer Science,2024,7,7.23,Software Developer
+S00592,Computer Science,2024,8,6.54,Software Developer
+S00593,Computer Science,2024,6,7.61,Software Developer
+S00594,Computer Science,2024,6,7.5,Data Scientist
+S00595,Computer Science,2024,5,6.92,Software Developer
+S00596,Computer Science,2024,7,8.2,Software Developer
+S00597,Computer Science,2024,7,6.94,Software Developer
+S00598,Computer Science,2024,8,7.31,Software Developer
+S00599,Computer Science,2024,5,6.75,Software Developer
+S00600,Computer Science,2024,7,6.13,Data Scientist
+S00601,Computer Science,2024,8,8.57,Software Developer
+S00602,Computer Science,2024,8,8.28,Data Scientist
+S00603,Computer Science,2024,7,6.68,Software Developer
+S00604,Computer Science,2024,7,5.73,Data Scientist
+S00605,Computer Science,2024,8,6.05,Software Developer
+S00606,Computer Science,2024,5,8.07,Software Developer
+S00607,Computer Science,2024,6,7.48,Data Scientist
+S00608,Computer Science,2024,8,6.9,Software Developer
+S00609,Computer Science,2024,7,6.54,Data Scientist
+S00610,Computer Science,2024,8,7.67,Software Developer
+S00611,Computer Science,2024,7,7.57,Software Developer
+S00612,Computer Science,2024,7,5.97,Software Developer
+S00613,Computer Science,2024,6,7.53,Software Developer
+S00614,Computer Science,2024,8,8.41,Software Developer
+S00615,Computer Science,2024,6,8.53,Software Developer
+S00616,Computer Science,2024,5,8.53,Software Developer
+S00617,Computer Science,2024,8,7.49,Software Developer
+S00618,Computer Science,2024,6,7.0,Software Developer
+S00619,Computer Science,2024,8,8.15,Software Developer
+S00620,Computer Science,2024,7,7.94,Software Developer
+S00621,Computer Science,2024,8,6.25,Software Developer
+S00622,Computer Science,2024,7,6.53,Data Scientist
+S00623,Computer Science,2024,6,9.3,Software Developer
+S00624,Computer Science,2024,5,7.3,Software Developer
+S00625,Computer Science,2024,5,7.51,Data Scientist
+S00626,Computer Science,2024,5,8.03,Software Developer
+S00627,Computer Science,2024,5,6.94,Data Scientist
+S00628,Computer Science,2024,7,6.89,Data Scientist
+S00629,Computer Science,2024,6,6.85,Software Developer
+S00630,Computer Science,2024,8,7.02,Software Developer
+S00631,Computer Science,2024,6,9.19,Data Scientist
+S00632,Computer Science,2024,5,6.05,Software Developer
+S00633,Computer Science,2024,8,9.16,Software Developer
+S00634,Computer Science,2024,7,7.04,Software Developer
+S00635,Data Science,2024,8,6.42,Data Scientist
+S00636,Data Science,2024,6,7.05,Data Scientist
+S00637,Data Science,2024,8,8.22,Data Scientist
+S00638,Data Science,2024,8,7.38,Data Scientist
+S00639,Data Science,2024,7,7.41,Data Analyst
+S00640,Data Science,2024,7,7.39,Data Analyst
+S00641,Data Science,2024,7,8.05,Data Scientist
+S00642,Data Science,2024,7,7.28,Data Scientist
+S00643,Data Science,2024,8,7.69,Data Scientist
+S00644,Data Science,2024,7,5.88,Data Scientist
+S00645,Data Science,2024,8,8.29,Data Analyst
+S00646,Data Science,2024,5,7.96,Data Scientist
+S00647,Data Science,2024,6,7.71,Data Scientist
+S00648,Data Science,2024,5,5.0,Data Scientist
+S00649,Data Science,2024,5,8.97,Data Scientist
+S00650,Data Science,2024,8,6.17,Data Scientist
+S00651,Data Science,2024,8,7.89,Data Analyst
+S00652,Data Science,2024,8,7.83,Data Scientist
+S00653,Data Science,2024,8,8.05,Data Scientist
+S00654,Data Science,2024,7,7.64,Data Analyst
+S00655,Data Science,2024,5,6.43,Data Analyst
+S00656,Data Science,2024,6,7.05,Data Analyst
+S00657,Data Science,2024,6,7.85,Data Analyst
+S00658,Data Science,2024,7,8.38,Data Scientist
+S00659,Data Science,2024,7,6.88,Data Analyst
+S00660,Data Science,2024,5,8.43,Data Scientist
+S00661,Data Science,2024,8,7.84,Data Scientist
+S00662,Data Science,2024,7,6.83,Data Scientist
+S00663,Data Science,2024,6,7.48,Data Scientist
+S00664,Data Science,2024,5,7.85,Data Scientist
+S00665,Data Science,2024,7,5.83,Data Scientist
+S00666,Data Science,2024,7,6.08,Data Analyst
+S00667,Data Science,2024,8,7.52,Data Scientist
+S00668,Data Science,2024,7,10.0,Data Scientist
+S00669,Data Science,2024,6,8.46,Data Scientist
+S00670,Data Science,2024,8,6.83,Data Analyst
+S00671,Data Science,2024,7,7.94,Data Scientist
+S00672,Data Science,2024,5,8.22,Data Analyst
+S00673,Data Science,2024,5,7.93,Data Scientist
+S00674,Data Science,2024,8,8.57,Data Analyst
+S00675,Data Science,2024,8,7.08,Data Scientist
+S00676,Data Science,2024,5,6.25,Data Scientist
+S00677,Data Science,2024,6,6.88,Data Analyst
+S00678,Data Science,2024,6,7.95,Data Scientist
+S00679,Data Science,2024,5,6.54,Data Scientist
+S00680,Data Science,2024,5,6.75,Data Analyst
+S00681,Data Science,2024,5,6.8,Data Scientist
+S00682,Data Science,2024,6,8.37,Data Scientist
+S00683,Data Science,2024,8,7.62,Data Analyst
+S00684,Data Science,2024,6,7.73,Data Scientist
+S00685,Data Science,2024,6,7.3,Data Analyst
+S00686,Data Science,2024,5,8.32,Data Analyst
+S00687,Data Science,2024,5,5.93,Data Scientist
+S00688,Data Science,2024,6,6.68,Data Scientist
+S00689,Data Science,2024,8,6.0,Data Scientist
+S00690,Data Science,2024,5,7.23,Data Scientist
+S00691,Data Science,2024,8,8.55,Data Scientist
+S00692,Data Science,2024,8,8.01,Data Analyst
+S00693,Data Science,2024,7,6.75,Data Scientist
+S00694,Data Science,2024,6,8.45,Data Analyst
+S00695,Data Science,2024,6,7.34,Data Scientist
+S00696,Data Science,2024,5,6.49,Data Scientist
+S00697,Data Science,2024,7,7.65,Data Scientist
+S00698,Data Science,2024,7,8.35,Data Scientist
+S00699,Data Science,2024,8,9.8,Data Analyst
+S00700,Data Science,2024,7,7.88,Data Scientist
+S00701,Data Science,2024,7,7.47,Data Scientist
+S00702,Data Science,2024,5,6.87,Data Scientist
+S00703,Data Science,2024,6,6.96,Data Analyst
+S00704,Data Science,2024,6,6.13,Data Analyst
+S00705,Data Science,2024,7,7.38,Data Scientist
+S00706,Data Science,2024,7,8.52,Data Analyst
+S00707,Data Science,2024,7,7.42,Data Scientist
+S00708,Data Science,2024,6,7.8,Data Analyst
+S00709,Data Science,2024,7,6.35,Data Scientist
+S00710,Data Science,2024,7,6.97,Data Scientist
+S00711,Data Science,2024,6,8.06,Data Analyst
+S00712,Data Science,2024,6,8.26,Data Scientist
+S00713,Data Science,2024,6,8.05,Data Scientist
+S00714,Data Science,2024,6,7.13,Data Scientist
+S00715,Data Science,2024,8,7.23,Data Scientist
+S00716,Data Science,2024,8,7.77,Data Scientist
+S00717,Data Science,2024,8,7.85,Data Scientist
+S00718,Data Science,2024,8,7.25,Data Analyst
+S00719,Data Science,2024,7,7.0,Data Analyst
+S00720,Data Science,2024,8,8.78,Data Scientist
+S00721,Data Science,2024,5,8.38,Data Analyst
+S00722,Data Science,2024,5,8.61,Data Scientist
+S00723,Data Science,2024,5,7.7,Data Scientist
+S00724,Data Science,2024,8,6.2,Data Analyst
+S00725,Data Science,2024,8,7.99,Data Scientist
+S00726,Data Science,2024,7,6.52,Data Scientist
+S00727,Data Science,2024,5,8.21,Data Scientist
+S00728,Data Science,2024,8,6.53,Data Analyst
+S00729,Data Science,2024,5,8.18,Data Scientist
+S00730,Data Science,2024,6,7.96,Data Scientist
+S00731,Electronics,2024,5,7.4,Core Engineer
+S00732,Electronics,2024,5,7.13,Software Developer
+S00733,Electronics,2024,6,7.87,Core Engineer
+S00734,Electronics,2024,5,6.68,Core Engineer
+S00735,Electronics,2024,6,7.54,Core Engineer
+S00736,Electronics,2024,8,7.38,Software Developer
+S00737,Electronics,2024,5,7.69,Core Engineer
+S00738,Electronics,2024,7,8.47,Core Engineer
+S00739,Electronics,2024,6,5.8,Software Developer
+S00740,Electronics,2024,7,8.77,Core Engineer
+S00741,Electronics,2024,6,7.45,Core Engineer
+S00742,Electronics,2024,5,7.18,Core Engineer
+S00743,Electronics,2024,5,7.31,Software Developer
+S00744,Electronics,2024,5,7.37,Core Engineer
+S00745,Electronics,2024,7,6.74,Core Engineer
+S00746,Electronics,2024,5,7.69,Core Engineer
+S00747,Electronics,2024,6,7.49,Software Developer
+S00748,Electronics,2024,8,8.61,Core Engineer
+S00749,Electronics,2024,7,8.53,Core Engineer
+S00750,Electronics,2024,5,8.31,Core Engineer
+S00751,Electronics,2024,7,8.96,Core Engineer
+S00752,Electronics,2024,8,7.63,Software Developer
+S00753,Electronics,2024,8,7.39,Core Engineer
+S00754,Electronics,2024,8,6.74,Core Engineer
+S00755,Electronics,2024,5,8.55,Core Engineer
+S00756,Electronics,2024,8,7.98,Core Engineer
+S00757,Electronics,2024,8,7.03,Core Engineer
+S00758,Electronics,2024,5,7.38,Core Engineer
+S00759,Electronics,2024,5,5.9,Core Engineer
+S00760,Electronics,2024,8,6.81,Software Developer
+S00761,Electronics,2024,8,7.53,Core Engineer
+S00762,Electronics,2024,8,6.89,Core Engineer
+S00763,Electronics,2024,6,6.93,Core Engineer
+S00764,Electronics,2024,5,7.98,Core Engineer
+S00765,Electronics,2024,8,7.81,Core Engineer
+S00766,Electronics,2024,8,8.01,Core Engineer
+S00767,Electronics,2024,8,7.1,Core Engineer
+S00768,Electronics,2024,8,5.0,Core Engineer
+S00769,Electronics,2024,7,8.52,Core Engineer
+S00770,Electronics,2024,6,7.8,Core Engineer
+S00771,Electronics,2024,7,8.73,Core Engineer
+S00772,Electronics,2024,8,7.98,Software Developer
+S00773,Electronics,2024,5,8.05,Software Developer
+S00774,Electronics,2024,8,8.25,Software Developer
+S00775,Electronics,2024,7,6.77,Core Engineer
+S00776,Electronics,2024,6,7.2,Core Engineer
+S00777,Electronics,2024,5,5.51,Software Developer
+S00778,Electronics,2024,6,6.27,Core Engineer
+S00779,Electronics,2024,8,6.21,Software Developer
+S00780,Electronics,2024,7,6.42,Core Engineer
+S00781,Electronics,2024,8,8.13,Core Engineer
+S00782,Electronics,2024,6,8.63,Core Engineer
+S00783,Electronics,2024,8,6.11,Core Engineer
+S00784,Electronics,2024,6,6.99,Core Engineer
+S00785,Electronics,2024,7,6.85,Core Engineer
+S00786,Electronics,2024,6,7.94,Core Engineer
+S00787,Electronics,2024,7,6.4,Software Developer
+S00788,Electronics,2024,8,8.06,Core Engineer
+S00789,Electronics,2024,7,6.88,Core Engineer
+S00790,Electronics,2024,6,6.35,Core Engineer
+S00791,Electronics,2024,5,8.31,Core Engineer
+S00792,Electronics,2024,7,8.19,Core Engineer
+S00793,Electronics,2024,5,7.17,Core Engineer
+S00794,Electronics,2024,7,8.42,Core Engineer
+S00795,Electronics,2024,7,6.56,Core Engineer
+S00796,Mechanical,2024,6,7.73,Core Engineer
+S00797,Mechanical,2024,8,5.63,Core Engineer
+S00798,Mechanical,2024,7,7.73,Core Engineer
+S00799,Mechanical,2024,8,6.24,Core Engineer
+S00800,Mechanical,2024,7,8.61,Core Engineer
+S00801,Mechanical,2024,8,7.37,Core Engineer
+S00802,Mechanical,2024,6,8.26,Core Engineer
+S00803,Mechanical,2024,8,7.92,Core Engineer
+S00804,Mechanical,2024,8,7.57,Core Engineer
+S00805,Mechanical,2024,5,7.4,Core Engineer
+S00806,Mechanical,2024,6,9.25,Core Engineer
+S00807,Mechanical,2024,6,7.6,Core Engineer
+S00808,Mechanical,2024,7,8.85,Core Engineer
+S00809,Mechanical,2024,8,6.87,Core Engineer
+S00810,Mechanical,2024,6,7.49,Core Engineer
+S00811,Mechanical,2024,5,7.68,Core Engineer
+S00812,Mechanical,2024,5,6.6,Core Engineer
+S00813,Mechanical,2024,6,8.15,Core Engineer
+S00814,Mechanical,2024,8,7.36,Core Engineer
+S00815,Mechanical,2024,7,7.94,Core Engineer
+S00816,Mechanical,2024,6,7.24,Core Engineer
+S00817,Mechanical,2024,5,7.91,Core Engineer
+S00818,Mechanical,2024,5,8.48,Core Engineer
+S00819,Mechanical,2024,6,5.87,Core Engineer
+S00820,Mechanical,2024,5,7.63,Core Engineer
+S00821,Mechanical,2024,7,6.23,Core Engineer
+S00822,Mechanical,2024,7,8.57,Core Engineer
+S00823,Mechanical,2024,5,7.86,Core Engineer
+S00824,Mechanical,2024,7,7.47,Core Engineer
+S00825,Mechanical,2024,5,8.43,Core Engineer
+S00826,Mechanical,2024,7,6.29,Core Engineer
+S00827,Mechanical,2024,7,7.4,Core Engineer
+S00828,Mechanical,2024,6,7.77,Core Engineer
+S00829,Mechanical,2024,7,6.24,Core Engineer
+S00830,Mechanical,2024,8,6.54,Core Engineer
+S00831,Mechanical,2024,5,7.69,Core Engineer
+S00832,Mechanical,2024,8,7.94,Core Engineer
+S00833,Mechanical,2024,7,6.11,Core Engineer
+S00834,Mechanical,2024,6,7.08,Core Engineer
+S00835,Mechanical,2024,7,8.94,Core Engineer
+S00836,Mechanical,2024,7,5.0,Core Engineer
+S00837,Mechanical,2024,8,7.34,Core Engineer
+S00838,Mechanical,2024,7,7.83,Core Engineer
+S00839,Mechanical,2024,8,8.5,Core Engineer
+S00840,Mechanical,2024,7,8.79,Core Engineer
+S00841,Mechanical,2024,6,6.62,Core Engineer
+S00842,Mechanical,2024,5,6.01,Core Engineer
+S00843,Mechanical,2024,7,6.32,Core Engineer
+S00844,Mechanical,2024,5,6.56,Core Engineer
+S00845,Mechanical,2024,7,6.72,Core Engineer
+S00846,Mechanical,2024,6,8.18,Core Engineer
+S00847,Mechanical,2024,6,6.7,Core Engineer
+S00848,Mechanical,2024,5,7.11,Core Engineer
+S00849,Mechanical,2024,8,6.98,Core Engineer
+S00850,Mechanical,2024,7,7.7,Core Engineer
+S00851,Mechanical,2024,8,7.95,Core Engineer
+S00852,Mechanical,2024,7,6.78,Core Engineer
+S00853,Business Admin,2024,5,7.46,Business Analyst
+S00854,Business Admin,2024,7,6.44,Business Analyst
+S00855,Business Admin,2024,8,8.76,Business Analyst
+S00856,Business Admin,2024,7,7.71,Business Analyst
+S00857,Business Admin,2024,5,6.83,Business Analyst
+S00858,Business Admin,2024,7,8.57,Business Analyst
+S00859,Business Admin,2024,6,6.44,Data Analyst
+S00860,Business Admin,2024,7,7.2,Data Analyst
+S00861,Business Admin,2024,8,6.2,Data Analyst
+S00862,Business Admin,2024,6,7.76,Business Analyst
+S00863,Business Admin,2024,5,7.48,Business Analyst
+S00864,Business Admin,2024,5,7.38,Data Analyst
+S00865,Business Admin,2024,5,7.23,Business Analyst
+S00866,Business Admin,2024,7,6.59,Business Analyst
+S00867,Business Admin,2024,5,7.09,Business Analyst
+S00868,Business Admin,2024,8,7.52,Business Analyst
+S00869,Business Admin,2024,7,7.27,Business Analyst
+S00870,Business Admin,2024,7,8.54,Data Analyst
+S00871,Business Admin,2024,7,6.61,Business Analyst
+S00872,Business Admin,2024,8,6.21,Data Analyst
+S00873,Business Admin,2024,8,7.8,Business Analyst
+S00874,Business Admin,2024,6,6.94,Data Analyst
+S00875,Business Admin,2024,8,8.28,Business Analyst
+S00876,Business Admin,2024,5,7.02,Business Analyst
+S00877,Business Admin,2024,8,7.3,Business Analyst
+S00878,Business Admin,2024,6,6.79,Data Analyst
+S00879,Business Admin,2024,7,7.57,Data Analyst
+S00880,Business Admin,2024,5,8.25,Business Analyst
+S00881,Business Admin,2024,8,8.42,Business Analyst
+S00882,Business Admin,2024,5,7.2,Business Analyst
+S00883,Business Admin,2024,5,7.98,Data Analyst
+S00884,Business Admin,2024,7,6.73,Data Analyst
+S00885,Business Admin,2024,5,7.51,Data Analyst
+S00886,Business Admin,2024,6,8.1,Business Analyst
+S00887,Business Admin,2024,6,6.76,Business Analyst
+S00888,Business Admin,2024,8,8.31,Data Analyst
+S00889,Business Admin,2024,5,7.47,Data Analyst
+S00890,Business Admin,2024,5,7.33,Data Analyst
+S00891,Business Admin,2024,6,6.51,Data Analyst
+S00892,Business Admin,2024,6,6.3,Data Analyst
+S00893,Business Admin,2024,7,6.71,Data Analyst
+S00894,Business Admin,2024,5,6.96,Data Analyst
+S00895,Business Admin,2024,6,6.83,Business Analyst
+S00896,Business Admin,2024,7,7.14,Business Analyst
+S00897,Business Admin,2024,8,6.49,Data Analyst
+S00898,Business Admin,2024,6,7.87,Business Analyst
+S00899,Business Admin,2024,7,7.79,Data Analyst
+S00900,Business Admin,2024,6,8.32,Business Analyst
+S00901,Business Admin,2024,5,6.54,Data Analyst
+S00902,Business Admin,2024,7,7.61,Business Analyst
+S00903,Business Admin,2024,6,9.37,Data Analyst
+S00904,Business Admin,2024,6,6.63,Business Analyst
+S00905,Business Admin,2024,8,8.03,Business Analyst
+S00906,Business Admin,2024,8,8.1,Data Analyst
+S00907,Business Admin,2024,8,5.85,Data Analyst
+S00908,Business Admin,2024,6,7.34,Data Analyst
+S00909,Business Admin,2024,5,8.21,Data Analyst
+S00910,Business Admin,2024,8,7.54,Business Analyst
+S00911,Business Admin,2024,7,8.45,Data Analyst
+S00912,Business Admin,2024,5,5.45,Data Analyst
+S00913,Business Admin,2024,5,5.94,Business Analyst
+S00914,Business Admin,2024,5,7.8,Business Analyst
+S00915,Business Admin,2024,8,7.42,Data Analyst
+S00916,Business Admin,2024,7,8.93,Business Analyst
+S00917,Business Admin,2024,8,7.17,Data Analyst
+S00918,Business Admin,2024,6,7.21,Business Analyst
+S00919,Business Admin,2024,7,8.56,Business Analyst
+S00920,Business Admin,2024,7,6.68,Business Analyst
+S00921,Business Admin,2024,6,7.78,Business Analyst
+S00922,Business Admin,2024,7,6.26,Data Analyst
+S00923,Business Admin,2024,7,7.04,Business Analyst
+S00924,Business Admin,2024,5,7.97,Business Analyst
+S00925,Business Admin,2024,7,7.81,Business Analyst
+S00926,Business Admin,2024,5,6.73,Business Analyst
+S00927,Business Admin,2024,7,6.75,Business Analyst
+S00928,Business Admin,2024,8,5.8,Data Analyst
+S00929,Business Admin,2024,7,6.7,Business Analyst
+S00930,Business Admin,2024,6,7.72,Business Analyst
+S00931,Business Admin,2024,7,6.08,Business Analyst
+S00932,Business Admin,2024,5,7.27,Business Analyst
+S00933,Business Admin,2024,7,7.44,Data Analyst
+S00934,Business Admin,2024,8,6.26,Business Analyst
+S00935,Business Admin,2024,8,7.89,Business Analyst
+S00936,Business Admin,2024,5,6.41,Business Analyst
+S00937,Business Admin,2024,7,7.06,Data Analyst
+S00938,Business Admin,2024,8,8.13,Business Analyst
+S00939,Business Admin,2024,7,7.56,Business Analyst
+S00940,Business Admin,2024,7,8.75,Business Analyst
+S00941,Business Admin,2024,6,6.1,Business Analyst
+S00942,Business Admin,2024,5,6.25,Business Analyst
+S00943,Business Admin,2024,6,7.44,Business Analyst
+S00944,Business Admin,2024,6,5.61,Business Analyst
+S00945,Business Admin,2024,7,8.34,Data Analyst
+S00946,Business Admin,2024,8,7.28,Data Analyst
+S00947,Business Admin,2024,7,5.18,Business Analyst
+S00948,Business Admin,2024,7,7.06,Business Analyst
+S00949,Business Admin,2024,8,6.78,Business Analyst
+S00950,Business Admin,2024,7,5.85,Business Analyst
+S00951,Business Admin,2024,6,7.91,Business Analyst
+S00952,Business Admin,2024,7,7.68,Business Analyst
+S00953,Business Admin,2024,7,7.85,Data Analyst
+S00954,Business Admin,2024,8,8.02,Business Analyst
+S00955,Business Admin,2024,8,8.14,Business Analyst
+S00956,Business Admin,2024,7,6.51,Data Analyst
+S00957,Business Admin,2024,6,7.04,Data Analyst
+S00958,Business Admin,2024,5,6.81,Business Analyst
+S00959,Business Admin,2024,8,7.47,Business Analyst
+S00960,Commerce,2024,8,7.22,Business Analyst
+S00961,Commerce,2024,7,6.77,Data Analyst
+S00962,Commerce,2024,8,6.73,Business Analyst
+S00963,Commerce,2024,5,7.35,Business Analyst
+S00964,Commerce,2024,8,7.9,Business Analyst
+S00965,Commerce,2024,5,7.28,Business Analyst
+S00966,Commerce,2024,7,7.66,Business Analyst
+S00967,Commerce,2024,6,8.64,Business Analyst
+S00968,Commerce,2024,7,6.05,Business Analyst
+S00969,Commerce,2024,6,7.83,Business Analyst
+S00970,Commerce,2024,7,7.82,Business Analyst
+S00971,Commerce,2024,5,6.43,Business Analyst
+S00972,Commerce,2024,8,7.72,Business Analyst
+S00973,Commerce,2024,8,7.84,Business Analyst
+S00974,Commerce,2024,7,7.52,Business Analyst
+S00975,Commerce,2024,6,6.55,Data Analyst
+S00976,Commerce,2024,6,7.4,Business Analyst
+S00977,Commerce,2024,5,7.08,Business Analyst
+S00978,Commerce,2024,5,7.15,Business Analyst
+S00979,Commerce,2024,5,8.41,Business Analyst
+S00980,Commerce,2024,6,7.22,Business Analyst
+S00981,Commerce,2024,8,7.8,Business Analyst
+S00982,Commerce,2024,5,8.38,Business Analyst
+S00983,Commerce,2024,6,7.67,Data Analyst
+S00984,Commerce,2024,5,7.44,Data Analyst
+S00985,Commerce,2024,7,6.15,Business Analyst
+S00986,Commerce,2024,8,7.35,Business Analyst
+S00987,Commerce,2024,7,7.94,Business Analyst
+S00988,Commerce,2024,8,7.06,Business Analyst
+S00989,Commerce,2024,7,9.09,Business Analyst
+S00990,Commerce,2024,8,7.17,Data Analyst
+S00991,Commerce,2024,7,7.51,Business Analyst
+S00992,Commerce,2024,7,8.1,Business Analyst
+S00993,Commerce,2024,8,7.28,Business Analyst
+S00994,Commerce,2024,8,7.93,Business Analyst
+S00995,Commerce,2024,6,7.79,Data Analyst
+S00996,Commerce,2024,7,6.84,Business Analyst
+S00997,Commerce,2024,8,8.35,Data Analyst
+S00998,Commerce,2024,7,6.18,Data Analyst
+S00999,Commerce,2024,5,7.53,Business Analyst
+S01000,Commerce,2024,8,7.43,Business Analyst
+S01001,Commerce,2024,7,7.56,Business Analyst
+S01002,Commerce,2024,6,5.97,Business Analyst
+S01003,Commerce,2024,7,7.49,Business Analyst
+S01004,Commerce,2024,6,8.77,Business Analyst
+S01005,Commerce,2024,8,7.53,Business Analyst
+S01006,Commerce,2024,5,7.96,Data Analyst
+S01007,Commerce,2024,5,7.63,Business Analyst
+S01008,Commerce,2024,7,8.91,Business Analyst
+S01009,Commerce,2024,6,7.54,Business Analyst
+S01010,Commerce,2024,5,6.58,Business Analyst
+S01011,Commerce,2024,6,7.17,Business Analyst
+S01012,Commerce,2024,5,8.23,Business Analyst
+S01013,Commerce,2024,5,5.13,Business Analyst
+S01014,Commerce,2024,6,6.65,Data Analyst
+S01015,Commerce,2024,6,7.28,Business Analyst
+S01016,Commerce,2024,5,7.46,Business Analyst
+S01017,Commerce,2024,5,8.45,Business Analyst
+S01018,Commerce,2024,6,7.88,Business Analyst
+S01019,Commerce,2024,8,6.92,Business Analyst
+S01020,Commerce,2024,5,6.01,Business Analyst
+S01021,Commerce,2024,6,7.51,Business Analyst
+S01022,Commerce,2024,5,7.94,Business Analyst
+S01023,Commerce,2024,6,7.67,Business Analyst
+S01024,Commerce,2024,6,7.97,Business Analyst
+S01025,Commerce,2024,5,7.55,Data Analyst
+S01026,Commerce,2024,7,6.71,Business Analyst
+S01027,Commerce,2024,5,8.38,Data Analyst
+S01028,Commerce,2024,7,7.14,Business Analyst
+S01029,Commerce,2024,8,8.44,Data Analyst
+S01030,Commerce,2024,6,8.21,Business Analyst
+S01031,Commerce,2024,7,7.59,Business Analyst
+S01032,Commerce,2024,8,6.9,Business Analyst
+S01033,Commerce,2024,5,7.74,Data Analyst
+S01034,Commerce,2024,7,7.82,Data Analyst
+S01035,Commerce,2024,8,8.86,Data Analyst
+S01036,Commerce,2024,8,7.9,Business Analyst
+S01037,Commerce,2024,8,5.84,Business Analyst
+S01038,Commerce,2024,7,6.69,Business Analyst
+S01039,Commerce,2024,7,7.22,Business Analyst
+S01040,Commerce,2024,6,6.13,Business Analyst
+S01041,Commerce,2024,7,6.72,Business Analyst
+S01042,Commerce,2024,5,8.1,Business Analyst
+S01043,Commerce,2024,7,7.92,Business Analyst
+S01044,Commerce,2024,5,7.24,Business Analyst
+S01045,Commerce,2024,7,7.66,Business Analyst
+S01046,Commerce,2024,8,6.93,Data Analyst
+S01047,Commerce,2024,5,7.75,Business Analyst
+S01048,Commerce,2024,6,6.81,Business Analyst
+S01049,Computer Science,2025,7,7.96,Software Developer
+S01050,Computer Science,2025,6,6.26,Software Developer
+S01051,Computer Science,2025,7,8.3,Software Developer
+S01052,Computer Science,2025,6,5.91,Data Scientist
+S01053,Computer Science,2025,5,6.42,Software Developer
+S01054,Computer Science,2025,8,8.08,Software Developer
+S01055,Computer Science,2025,5,8.19,Software Developer
+S01056,Computer Science,2025,5,7.9,Software Developer
+S01057,Computer Science,2025,8,7.41,Software Developer
+S01058,Computer Science,2025,6,7.54,Software Developer
+S01059,Computer Science,2025,6,7.86,Data Scientist
+S01060,Computer Science,2025,5,5.0,Software Developer
+S01061,Computer Science,2025,6,6.76,Data Scientist
+S01062,Computer Science,2025,5,8.23,Software Developer
+S01063,Computer Science,2025,5,6.84,Software Developer
+S01064,Computer Science,2025,5,7.84,Data Scientist
+S01065,Computer Science,2025,7,6.57,Software Developer
+S01066,Computer Science,2025,5,7.12,Software Developer
+S01067,Computer Science,2025,7,7.43,Data Scientist
+S01068,Computer Science,2025,6,7.24,Software Developer
+S01069,Computer Science,2025,8,6.6,Data Scientist
+S01070,Computer Science,2025,5,5.48,Software Developer
+S01071,Computer Science,2025,6,9.1,Data Scientist
+S01072,Computer Science,2025,7,6.92,Data Scientist
+S01073,Computer Science,2025,6,7.22,Software Developer
+S01074,Computer Science,2025,6,6.71,Software Developer
+S01075,Computer Science,2025,5,7.23,Software Developer
+S01076,Computer Science,2025,6,7.8,Software Developer
+S01077,Computer Science,2025,7,6.18,Data Scientist
+S01078,Computer Science,2025,7,7.54,Software Developer
+S01079,Computer Science,2025,6,7.39,Software Developer
+S01080,Computer Science,2025,8,7.38,Software Developer
+S01081,Computer Science,2025,7,6.84,Software Developer
+S01082,Computer Science,2025,7,8.19,Data Scientist
+S01083,Computer Science,2025,6,6.9,Software Developer
+S01084,Computer Science,2025,7,8.36,Data Scientist
+S01085,Computer Science,2025,7,8.0,Software Developer
+S01086,Computer Science,2025,5,6.99,Software Developer
+S01087,Computer Science,2025,5,8.22,Software Developer
+S01088,Computer Science,2025,5,7.9,Software Developer
+S01089,Computer Science,2025,6,7.06,Software Developer
+S01090,Computer Science,2025,5,7.13,Software Developer
+S01091,Computer Science,2025,5,8.45,Software Developer
+S01092,Computer Science,2025,5,5.62,Data Scientist
+S01093,Computer Science,2025,5,6.56,Software Developer
+S01094,Computer Science,2025,5,6.73,Data Scientist
+S01095,Computer Science,2025,5,7.44,Data Scientist
+S01096,Computer Science,2025,8,7.58,Software Developer
+S01097,Computer Science,2025,8,8.77,Software Developer
+S01098,Computer Science,2025,6,5.65,Software Developer
+S01099,Computer Science,2025,8,7.3,Software Developer
+S01100,Computer Science,2025,7,6.87,Software Developer
+S01101,Computer Science,2025,6,7.58,Software Developer
+S01102,Computer Science,2025,5,7.63,Software Developer
+S01103,Computer Science,2025,8,6.09,Software Developer
+S01104,Computer Science,2025,6,8.03,Data Scientist
+S01105,Computer Science,2025,5,6.72,Data Scientist
+S01106,Computer Science,2025,6,8.12,Software Developer
+S01107,Computer Science,2025,7,7.82,Software Developer
+S01108,Computer Science,2025,6,7.89,Software Developer
+S01109,Computer Science,2025,6,5.0,Software Developer
+S01110,Computer Science,2025,5,6.75,Software Developer
+S01111,Computer Science,2025,5,8.99,Data Scientist
+S01112,Computer Science,2025,5,8.2,Software Developer
+S01113,Computer Science,2025,6,8.33,Software Developer
+S01114,Computer Science,2025,5,8.11,Data Scientist
+S01115,Computer Science,2025,7,7.16,Software Developer
+S01116,Computer Science,2025,5,8.66,Software Developer
+S01117,Computer Science,2025,7,7.82,Software Developer
+S01118,Computer Science,2025,7,7.51,Data Scientist
+S01119,Computer Science,2025,5,6.89,Software Developer
+S01120,Computer Science,2025,6,6.92,Software Developer
+S01121,Computer Science,2025,8,7.24,Data Scientist
+S01122,Computer Science,2025,7,7.98,Software Developer
+S01123,Computer Science,2025,5,6.63,Data Scientist
+S01124,Computer Science,2025,8,6.31,Data Scientist
+S01125,Computer Science,2025,6,7.41,Software Developer
+S01126,Computer Science,2025,5,6.93,Software Developer
+S01127,Computer Science,2025,5,6.28,Software Developer
+S01128,Computer Science,2025,6,5.8,Software Developer
+S01129,Computer Science,2025,5,7.86,Software Developer
+S01130,Computer Science,2025,5,6.72,Software Developer
+S01131,Computer Science,2025,5,5.85,Software Developer
+S01132,Computer Science,2025,5,6.57,Data Scientist
+S01133,Computer Science,2025,6,7.51,Data Scientist
+S01134,Computer Science,2025,8,8.88,Software Developer
+S01135,Computer Science,2025,5,7.28,Software Developer
+S01136,Computer Science,2025,7,8.14,Software Developer
+S01137,Computer Science,2025,8,6.27,Software Developer
+S01138,Computer Science,2025,6,7.69,Data Scientist
+S01139,Computer Science,2025,8,7.16,Software Developer
+S01140,Computer Science,2025,8,8.43,Data Scientist
+S01141,Computer Science,2025,8,8.21,Software Developer
+S01142,Computer Science,2025,6,7.51,Software Developer
+S01143,Computer Science,2025,6,8.16,Data Scientist
+S01144,Computer Science,2025,5,6.48,Software Developer
+S01145,Computer Science,2025,8,7.24,Software Developer
+S01146,Computer Science,2025,5,7.32,Data Scientist
+S01147,Computer Science,2025,6,6.86,Software Developer
+S01148,Computer Science,2025,8,7.78,Data Scientist
+S01149,Computer Science,2025,7,6.8,Data Scientist
+S01150,Computer Science,2025,6,7.7,Data Scientist
+S01151,Computer Science,2025,8,8.47,Software Developer
+S01152,Computer Science,2025,5,7.21,Software Developer
+S01153,Computer Science,2025,6,6.21,Software Developer
+S01154,Computer Science,2025,5,6.89,Software Developer
+S01155,Computer Science,2025,6,5.75,Data Scientist
+S01156,Computer Science,2025,5,7.74,Software Developer
+S01157,Computer Science,2025,5,6.5,Data Scientist
+S01158,Computer Science,2025,8,8.34,Software Developer
+S01159,Computer Science,2025,6,7.94,Software Developer
+S01160,Computer Science,2025,5,7.97,Data Scientist
+S01161,Computer Science,2025,8,6.52,Software Developer
+S01162,Computer Science,2025,6,7.01,Software Developer
+S01163,Computer Science,2025,7,5.0,Data Scientist
+S01164,Data Science,2025,8,5.0,Data Scientist
+S01165,Data Science,2025,7,7.83,Data Analyst
+S01166,Data Science,2025,7,9.54,Data Scientist
+S01167,Data Science,2025,8,8.05,Data Scientist
+S01168,Data Science,2025,6,5.88,Data Scientist
+S01169,Data Science,2025,6,7.51,Data Scientist
+S01170,Data Science,2025,5,7.66,Data Analyst
+S01171,Data Science,2025,6,6.91,Data Analyst
+S01172,Data Science,2025,7,6.72,Data Analyst
+S01173,Data Science,2025,8,5.79,Data Scientist
+S01174,Data Science,2025,5,7.53,Data Scientist
+S01175,Data Science,2025,7,7.68,Data Scientist
+S01176,Data Science,2025,6,7.92,Data Scientist
+S01177,Data Science,2025,8,7.5,Data Scientist
+S01178,Data Science,2025,7,6.44,Data Analyst
+S01179,Data Science,2025,5,8.45,Data Scientist
+S01180,Data Science,2025,6,5.22,Data Analyst
+S01181,Data Science,2025,7,6.0,Data Scientist
+S01182,Data Science,2025,8,6.37,Data Analyst
+S01183,Data Science,2025,6,7.56,Data Analyst
+S01184,Data Science,2025,5,7.1,Data Scientist
+S01185,Data Science,2025,6,6.98,Data Analyst
+S01186,Data Science,2025,7,7.87,Data Scientist
+S01187,Data Science,2025,6,7.77,Data Analyst
+S01188,Data Science,2025,6,6.78,Data Analyst
+S01189,Data Science,2025,8,8.13,Data Scientist
+S01190,Data Science,2025,8,6.58,Data Scientist
+S01191,Data Science,2025,7,7.2,Data Analyst
+S01192,Data Science,2025,7,7.37,Data Scientist
+S01193,Data Science,2025,8,7.11,Data Scientist
+S01194,Data Science,2025,7,6.36,Data Scientist
+S01195,Data Science,2025,6,7.48,Data Scientist
+S01196,Data Science,2025,6,8.1,Data Analyst
+S01197,Data Science,2025,7,8.56,Data Scientist
+S01198,Data Science,2025,5,6.12,Data Scientist
+S01199,Data Science,2025,8,8.22,Data Scientist
+S01200,Data Science,2025,6,7.54,Data Scientist
+S01201,Data Science,2025,5,7.05,Data Analyst
+S01202,Data Science,2025,7,6.73,Data Scientist
+S01203,Data Science,2025,8,6.97,Data Scientist
+S01204,Data Science,2025,7,8.53,Data Scientist
+S01205,Data Science,2025,6,9.0,Data Scientist
+S01206,Data Science,2025,7,6.76,Data Scientist
+S01207,Data Science,2025,5,7.93,Data Analyst
+S01208,Data Science,2025,8,7.93,Data Analyst
+S01209,Data Science,2025,7,8.14,Data Analyst
+S01210,Data Science,2025,5,7.47,Data Analyst
+S01211,Data Science,2025,5,7.17,Data Scientist
+S01212,Data Science,2025,6,7.6,Data Scientist
+S01213,Data Science,2025,6,6.96,Data Analyst
+S01214,Data Science,2025,7,7.48,Data Scientist
+S01215,Data Science,2025,5,6.42,Data Scientist
+S01216,Data Science,2025,6,7.48,Data Scientist
+S01217,Data Science,2025,7,6.29,Data Analyst
+S01218,Data Science,2025,6,7.36,Data Scientist
+S01219,Data Science,2025,5,6.68,Data Scientist
+S01220,Data Science,2025,5,6.91,Data Scientist
+S01221,Data Science,2025,5,7.28,Data Scientist
+S01222,Data Science,2025,7,7.32,Data Scientist
+S01223,Data Science,2025,8,7.76,Data Analyst
+S01224,Data Science,2025,8,7.0,Data Scientist
+S01225,Data Science,2025,5,9.1,Data Analyst
+S01226,Data Science,2025,5,6.64,Data Analyst
+S01227,Data Science,2025,6,5.99,Data Analyst
+S01228,Data Science,2025,5,7.89,Data Scientist
+S01229,Data Science,2025,6,7.21,Data Analyst
+S01230,Data Science,2025,6,7.28,Data Scientist
+S01231,Data Science,2025,8,7.09,Data Analyst
+S01232,Data Science,2025,7,8.43,Data Scientist
+S01233,Data Science,2025,6,6.43,Data Scientist
+S01234,Data Science,2025,7,5.8,Data Scientist
+S01235,Data Science,2025,7,7.35,Data Analyst
+S01236,Data Science,2025,7,7.09,Data Scientist
+S01237,Data Science,2025,6,6.83,Data Scientist
+S01238,Data Science,2025,8,7.57,Data Analyst
+S01239,Data Science,2025,6,6.72,Data Scientist
+S01240,Data Science,2025,6,6.68,Data Scientist
+S01241,Data Science,2025,7,7.6,Data Scientist
+S01242,Data Science,2025,8,8.03,Data Analyst
+S01243,Data Science,2025,6,8.4,Data Scientist
+S01244,Data Science,2025,8,5.54,Data Analyst
+S01245,Data Science,2025,5,7.01,Data Analyst
+S01246,Data Science,2025,8,6.14,Data Scientist
+S01247,Data Science,2025,6,7.81,Data Scientist
+S01248,Data Science,2025,8,7.12,Data Scientist
+S01249,Data Science,2025,5,7.78,Data Scientist
+S01250,Data Science,2025,8,7.11,Data Scientist
+S01251,Data Science,2025,5,6.28,Data Analyst
+S01252,Electronics,2025,6,7.79,Core Engineer
+S01253,Electronics,2025,8,7.35,Core Engineer
+S01254,Electronics,2025,6,8.75,Core Engineer
+S01255,Electronics,2025,7,5.36,Core Engineer
+S01256,Electronics,2025,5,8.63,Core Engineer
+S01257,Electronics,2025,6,7.23,Core Engineer
+S01258,Electronics,2025,6,8.45,Core Engineer
+S01259,Electronics,2025,5,8.17,Core Engineer
+S01260,Electronics,2025,5,7.37,Core Engineer
+S01261,Electronics,2025,5,5.62,Software Developer
+S01262,Electronics,2025,5,6.96,Core Engineer
+S01263,Electronics,2025,5,7.08,Core Engineer
+S01264,Electronics,2025,6,6.97,Core Engineer
+S01265,Electronics,2025,6,8.61,Core Engineer
+S01266,Electronics,2025,7,9.27,Core Engineer
+S01267,Electronics,2025,6,7.27,Software Developer
+S01268,Electronics,2025,5,7.24,Core Engineer
+S01269,Electronics,2025,6,6.3,Core Engineer
+S01270,Electronics,2025,7,7.8,Core Engineer
+S01271,Electronics,2025,8,9.0,Core Engineer
+S01272,Electronics,2025,6,6.03,Software Developer
+S01273,Electronics,2025,5,7.71,Core Engineer
+S01274,Electronics,2025,5,6.85,Core Engineer
+S01275,Electronics,2025,5,7.19,Core Engineer
+S01276,Electronics,2025,7,6.55,Core Engineer
+S01277,Electronics,2025,8,7.65,Core Engineer
+S01278,Electronics,2025,5,7.35,Software Developer
+S01279,Electronics,2025,7,6.69,Software Developer
+S01280,Electronics,2025,6,7.46,Core Engineer
+S01281,Electronics,2025,5,6.75,Core Engineer
+S01282,Electronics,2025,8,7.53,Core Engineer
+S01283,Electronics,2025,6,7.65,Core Engineer
+S01284,Electronics,2025,6,7.9,Core Engineer
+S01285,Electronics,2025,8,6.56,Core Engineer
+S01286,Electronics,2025,6,8.34,Software Developer
+S01287,Electronics,2025,7,7.84,Core Engineer
+S01288,Electronics,2025,7,6.2,Software Developer
+S01289,Electronics,2025,8,7.6,Core Engineer
+S01290,Electronics,2025,7,8.1,Core Engineer
+S01291,Electronics,2025,7,5.86,Core Engineer
+S01292,Electronics,2025,6,7.43,Core Engineer
+S01293,Electronics,2025,7,6.87,Software Developer
+S01294,Electronics,2025,7,7.02,Core Engineer
+S01295,Electronics,2025,6,7.29,Core Engineer
+S01296,Electronics,2025,5,7.03,Core Engineer
+S01297,Electronics,2025,6,7.11,Core Engineer
+S01298,Electronics,2025,6,6.6,Core Engineer
+S01299,Electronics,2025,7,6.59,Software Developer
+S01300,Electronics,2025,8,8.14,Core Engineer
+S01301,Electronics,2025,8,6.78,Software Developer
+S01302,Electronics,2025,7,6.34,Software Developer
+S01303,Electronics,2025,5,8.08,Core Engineer
+S01304,Electronics,2025,7,7.81,Core Engineer
+S01305,Electronics,2025,7,8.06,Core Engineer
+S01306,Electronics,2025,8,6.56,Core Engineer
+S01307,Electronics,2025,7,8.76,Core Engineer
+S01308,Electronics,2025,8,5.81,Core Engineer
+S01309,Electronics,2025,8,8.52,Core Engineer
+S01310,Electronics,2025,8,7.62,Core Engineer
+S01311,Electronics,2025,8,8.11,Core Engineer
+S01312,Electronics,2025,8,8.82,Software Developer
+S01313,Electronics,2025,5,7.4,Software Developer
+S01314,Electronics,2025,7,6.69,Software Developer
+S01315,Electronics,2025,6,7.42,Core Engineer
+S01316,Electronics,2025,8,7.06,Core Engineer
+S01317,Electronics,2025,7,7.85,Software Developer
+S01318,Electronics,2025,7,5.9,Core Engineer
+S01319,Electronics,2025,5,7.84,Core Engineer
+S01320,Electronics,2025,5,7.82,Core Engineer
+S01321,Electronics,2025,8,6.23,Core Engineer
+S01322,Electronics,2025,6,8.05,Core Engineer
+S01323,Electronics,2025,6,7.13,Core Engineer
+S01324,Mechanical,2025,8,6.68,Core Engineer
+S01325,Mechanical,2025,5,6.38,Core Engineer
+S01326,Mechanical,2025,8,6.38,Core Engineer
+S01327,Mechanical,2025,7,7.92,Core Engineer
+S01328,Mechanical,2025,7,7.14,Core Engineer
+S01329,Mechanical,2025,7,9.31,Core Engineer
+S01330,Mechanical,2025,6,8.51,Core Engineer
+S01331,Mechanical,2025,8,5.09,Core Engineer
+S01332,Mechanical,2025,7,7.67,Core Engineer
+S01333,Mechanical,2025,7,7.01,Core Engineer
+S01334,Mechanical,2025,5,6.23,Core Engineer
+S01335,Mechanical,2025,8,8.61,Core Engineer
+S01336,Mechanical,2025,8,8.23,Core Engineer
+S01337,Mechanical,2025,8,6.64,Core Engineer
+S01338,Mechanical,2025,5,6.4,Core Engineer
+S01339,Mechanical,2025,8,9.3,Core Engineer
+S01340,Mechanical,2025,5,6.72,Core Engineer
+S01341,Mechanical,2025,8,6.7,Core Engineer
+S01342,Mechanical,2025,6,7.45,Core Engineer
+S01343,Mechanical,2025,6,7.04,Core Engineer
+S01344,Mechanical,2025,7,6.85,Core Engineer
+S01345,Mechanical,2025,8,7.33,Core Engineer
+S01346,Mechanical,2025,7,7.6,Core Engineer
+S01347,Mechanical,2025,7,7.55,Core Engineer
+S01348,Mechanical,2025,5,8.12,Core Engineer
+S01349,Mechanical,2025,6,7.14,Core Engineer
+S01350,Mechanical,2025,5,7.11,Core Engineer
+S01351,Mechanical,2025,7,7.63,Core Engineer
+S01352,Mechanical,2025,7,8.05,Core Engineer
+S01353,Mechanical,2025,7,8.54,Core Engineer
+S01354,Mechanical,2025,5,7.39,Core Engineer
+S01355,Mechanical,2025,7,8.78,Core Engineer
+S01356,Mechanical,2025,5,8.11,Core Engineer
+S01357,Mechanical,2025,6,7.65,Core Engineer
+S01358,Mechanical,2025,8,6.53,Core Engineer
+S01359,Mechanical,2025,7,9.45,Core Engineer
+S01360,Mechanical,2025,8,8.29,Core Engineer
+S01361,Mechanical,2025,8,6.41,Core Engineer
+S01362,Mechanical,2025,7,7.14,Core Engineer
+S01363,Mechanical,2025,5,6.95,Core Engineer
+S01364,Mechanical,2025,6,8.6,Core Engineer
+S01365,Mechanical,2025,6,7.86,Core Engineer
+S01366,Mechanical,2025,7,6.58,Core Engineer
+S01367,Mechanical,2025,6,6.29,Core Engineer
+S01368,Mechanical,2025,7,8.79,Core Engineer
+S01369,Mechanical,2025,8,7.24,Core Engineer
+S01370,Mechanical,2025,6,6.74,Core Engineer
+S01371,Mechanical,2025,6,6.59,Core Engineer
+S01372,Mechanical,2025,6,5.79,Core Engineer
+S01373,Mechanical,2025,7,9.05,Core Engineer
+S01374,Mechanical,2025,7,8.53,Core Engineer
+S01375,Mechanical,2025,5,6.23,Core Engineer
+S01376,Mechanical,2025,7,6.06,Core Engineer
+S01377,Mechanical,2025,8,7.75,Core Engineer
+S01378,Mechanical,2025,6,7.25,Core Engineer
+S01379,Mechanical,2025,5,5.68,Core Engineer
+S01380,Mechanical,2025,6,6.81,Core Engineer
+S01381,Mechanical,2025,6,7.11,Core Engineer
+S01382,Mechanical,2025,5,7.18,Core Engineer
+S01383,Mechanical,2025,8,7.64,Core Engineer
+S01384,Mechanical,2025,6,8.96,Core Engineer
+S01385,Mechanical,2025,7,7.33,Core Engineer
+S01386,Mechanical,2025,7,6.69,Core Engineer
+S01387,Business Admin,2025,8,9.23,Business Analyst
+S01388,Business Admin,2025,8,7.11,Business Analyst
+S01389,Business Admin,2025,8,7.13,Business Analyst
+S01390,Business Admin,2025,8,7.37,Business Analyst
+S01391,Business Admin,2025,6,8.6,Business Analyst
+S01392,Business Admin,2025,5,7.2,Business Analyst
+S01393,Business Admin,2025,5,7.78,Business Analyst
+S01394,Business Admin,2025,6,7.66,Business Analyst
+S01395,Business Admin,2025,6,7.37,Business Analyst
+S01396,Business Admin,2025,6,7.55,Data Analyst
+S01397,Business Admin,2025,8,6.75,Business Analyst
+S01398,Business Admin,2025,6,7.43,Data Analyst
+S01399,Business Admin,2025,5,9.25,Business Analyst
+S01400,Business Admin,2025,7,7.02,Data Analyst
+S01401,Business Admin,2025,5,7.79,Business Analyst
+S01402,Business Admin,2025,5,7.35,Data Analyst
+S01403,Business Admin,2025,7,5.91,Data Analyst
+S01404,Business Admin,2025,6,8.17,Business Analyst
+S01405,Business Admin,2025,7,7.57,Business Analyst
+S01406,Business Admin,2025,8,6.62,Business Analyst
+S01407,Business Admin,2025,6,8.19,Business Analyst
+S01408,Business Admin,2025,5,8.13,Data Analyst
+S01409,Business Admin,2025,7,7.51,Data Analyst
+S01410,Business Admin,2025,6,6.97,Business Analyst
+S01411,Business Admin,2025,5,6.18,Data Analyst
+S01412,Business Admin,2025,6,7.59,Business Analyst
+S01413,Business Admin,2025,8,9.76,Business Analyst
+S01414,Business Admin,2025,5,7.25,Business Analyst
+S01415,Business Admin,2025,6,6.05,Data Analyst
+S01416,Business Admin,2025,8,7.06,Data Analyst
+S01417,Business Admin,2025,8,8.11,Business Analyst
+S01418,Business Admin,2025,5,7.7,Business Analyst
+S01419,Business Admin,2025,8,7.86,Data Analyst
+S01420,Business Admin,2025,7,8.58,Business Analyst
+S01421,Business Admin,2025,5,6.71,Business Analyst
+S01422,Business Admin,2025,7,7.75,Business Analyst
+S01423,Business Admin,2025,6,7.87,Business Analyst
+S01424,Business Admin,2025,8,6.61,Business Analyst
+S01425,Business Admin,2025,7,7.75,Business Analyst
+S01426,Business Admin,2025,5,7.89,Business Analyst
+S01427,Business Admin,2025,5,7.93,Business Analyst
+S01428,Business Admin,2025,6,7.52,Business Analyst
+S01429,Business Admin,2025,7,6.8,Business Analyst
+S01430,Business Admin,2025,7,7.18,Business Analyst
+S01431,Business Admin,2025,8,6.45,Business Analyst
+S01432,Business Admin,2025,5,7.17,Business Analyst
+S01433,Business Admin,2025,7,8.8,Business Analyst
+S01434,Business Admin,2025,6,8.45,Data Analyst
+S01435,Business Admin,2025,8,6.6,Data Analyst
+S01436,Business Admin,2025,6,7.4,Data Analyst
+S01437,Business Admin,2025,7,8.51,Business Analyst
+S01438,Business Admin,2025,6,8.79,Business Analyst
+S01439,Business Admin,2025,8,7.97,Data Analyst
+S01440,Business Admin,2025,6,7.91,Business Analyst
+S01441,Business Admin,2025,8,5.67,Business Analyst
+S01442,Business Admin,2025,7,7.61,Business Analyst
+S01443,Business Admin,2025,7,8.77,Data Analyst
+S01444,Business Admin,2025,8,7.74,Data Analyst
+S01445,Business Admin,2025,5,8.65,Business Analyst
+S01446,Business Admin,2025,8,5.74,Business Analyst
+S01447,Business Admin,2025,8,7.3,Data Analyst
+S01448,Business Admin,2025,8,6.43,Business Analyst
+S01449,Business Admin,2025,6,7.35,Business Analyst
+S01450,Business Admin,2025,6,7.6,Data Analyst
+S01451,Business Admin,2025,8,7.69,Business Analyst
+S01452,Business Admin,2025,8,6.49,Business Analyst
+S01453,Business Admin,2025,8,7.0,Business Analyst
+S01454,Business Admin,2025,8,5.81,Business Analyst
+S01455,Business Admin,2025,6,7.34,Business Analyst
+S01456,Business Admin,2025,8,7.57,Business Analyst
+S01457,Business Admin,2025,5,10.0,Business Analyst
+S01458,Business Admin,2025,5,6.55,Business Analyst
+S01459,Business Admin,2025,8,5.02,Business Analyst
+S01460,Business Admin,2025,8,7.65,Business Analyst
+S01461,Business Admin,2025,7,7.33,Data Analyst
+S01462,Business Admin,2025,5,8.97,Business Analyst
+S01463,Business Admin,2025,7,6.24,Data Analyst
+S01464,Business Admin,2025,6,5.96,Business Analyst
+S01465,Business Admin,2025,6,8.07,Data Analyst
+S01466,Business Admin,2025,7,7.19,Business Analyst
+S01467,Business Admin,2025,7,6.52,Business Analyst
+S01468,Business Admin,2025,7,8.58,Business Analyst
+S01469,Business Admin,2025,7,7.7,Business Analyst
+S01470,Business Admin,2025,6,7.2,Data Analyst
+S01471,Business Admin,2025,7,6.97,Business Analyst
+S01472,Business Admin,2025,6,7.3,Data Analyst
+S01473,Business Admin,2025,7,7.62,Business Analyst
+S01474,Business Admin,2025,6,8.65,Business Analyst
+S01475,Business Admin,2025,6,6.87,Business Analyst
+S01476,Business Admin,2025,8,8.5,Business Analyst
+S01477,Business Admin,2025,7,7.36,Data Analyst
+S01478,Business Admin,2025,5,7.75,Data Analyst
+S01479,Business Admin,2025,5,5.85,Business Analyst
+S01480,Business Admin,2025,8,6.95,Business Analyst
+S01481,Business Admin,2025,8,7.78,Data Analyst
+S01482,Business Admin,2025,5,6.18,Data Analyst
+S01483,Business Admin,2025,7,7.01,Business Analyst
+S01484,Business Admin,2025,5,7.84,Business Analyst
+S01485,Business Admin,2025,7,8.68,Business Analyst
+S01486,Business Admin,2025,8,7.89,Data Analyst
+S01487,Business Admin,2025,5,6.73,Data Analyst
+S01488,Business Admin,2025,5,7.74,Business Analyst
+S01489,Business Admin,2025,7,8.93,Business Analyst
+S01490,Business Admin,2025,8,6.6,Business Analyst
+S01491,Business Admin,2025,7,8.98,Business Analyst
+S01492,Commerce,2025,7,7.22,Business Analyst
+S01493,Commerce,2025,8,8.87,Business Analyst
+S01494,Commerce,2025,6,7.2,Business Analyst
+S01495,Commerce,2025,7,5.62,Business Analyst
+S01496,Commerce,2025,8,7.43,Business Analyst
+S01497,Commerce,2025,5,8.43,Business Analyst
+S01498,Commerce,2025,6,7.33,Business Analyst
+S01499,Commerce,2025,6,7.77,Business Analyst
+S01500,Commerce,2025,5,7.09,Business Analyst
+S01501,Commerce,2025,7,9.07,Business Analyst
+S01502,Commerce,2025,5,9.08,Data Analyst
+S01503,Commerce,2025,7,5.83,Data Analyst
+S01504,Commerce,2025,5,7.11,Business Analyst
+S01505,Commerce,2025,7,6.19,Data Analyst
+S01506,Commerce,2025,5,8.45,Business Analyst
+S01507,Commerce,2025,7,8.02,Business Analyst
+S01508,Commerce,2025,8,8.46,Business Analyst
+S01509,Commerce,2025,5,5.37,Business Analyst
+S01510,Commerce,2025,6,7.93,Business Analyst
+S01511,Commerce,2025,6,7.91,Business Analyst
+S01512,Commerce,2025,6,7.4,Business Analyst
+S01513,Commerce,2025,6,8.48,Business Analyst
+S01514,Commerce,2025,5,7.47,Business Analyst
+S01515,Commerce,2025,7,7.91,Business Analyst
+S01516,Commerce,2025,5,7.63,Business Analyst
+S01517,Commerce,2025,7,6.18,Business Analyst
+S01518,Commerce,2025,6,9.13,Business Analyst
+S01519,Commerce,2025,5,5.81,Business Analyst
+S01520,Commerce,2025,6,7.31,Business Analyst
+S01521,Commerce,2025,6,7.16,Data Analyst
+S01522,Commerce,2025,6,6.48,Business Analyst
+S01523,Commerce,2025,7,6.91,Business Analyst
+S01524,Commerce,2025,8,7.45,Business Analyst
+S01525,Commerce,2025,6,8.5,Data Analyst
+S01526,Commerce,2025,7,7.32,Data Analyst
+S01527,Commerce,2025,7,7.93,Data Analyst
+S01528,Commerce,2025,7,6.87,Business Analyst
+S01529,Commerce,2025,8,9.24,Business Analyst
+S01530,Commerce,2025,8,6.8,Business Analyst
+S01531,Commerce,2025,7,6.79,Business Analyst
+S01532,Commerce,2025,7,7.66,Business Analyst
+S01533,Commerce,2025,8,8.28,Business Analyst
+S01534,Commerce,2025,8,8.48,Business Analyst
+S01535,Commerce,2025,5,7.79,Business Analyst
+S01536,Commerce,2025,6,9.41,Business Analyst
+S01537,Commerce,2025,5,8.61,Business Analyst
+S01538,Commerce,2025,8,8.86,Data Analyst
+S01539,Commerce,2025,6,7.14,Business Analyst
+S01540,Commerce,2025,8,8.8,Business Analyst
+S01541,Commerce,2025,6,7.89,Business Analyst
+S01542,Commerce,2025,7,8.12,Business Analyst
+S01543,Commerce,2025,5,6.89,Business Analyst
+S01544,Commerce,2025,7,6.57,Business Analyst
+S01545,Commerce,2025,6,7.81,Business Analyst
+S01546,Commerce,2025,6,8.63,Business Analyst
+S01547,Commerce,2025,5,7.29,Business Analyst
+S01548,Commerce,2025,6,8.51,Business Analyst
+S01549,Commerce,2025,7,6.9,Business Analyst
+S01550,Commerce,2025,6,10.0,Business Analyst
+S01551,Commerce,2025,7,8.57,Business Analyst
+S01552,Commerce,2025,8,6.81,Business Analyst
+S01553,Commerce,2025,7,6.45,Business Analyst
+S01554,Commerce,2025,7,6.64,Business Analyst
+S01555,Commerce,2025,8,5.69,Business Analyst
+S01556,Commerce,2025,6,8.25,Business Analyst
+S01557,Commerce,2025,8,7.4,Data Analyst
+S01558,Commerce,2025,6,5.55,Data Analyst
+S01559,Commerce,2025,5,6.52,Business Analyst
+S01560,Commerce,2025,5,6.9,Business Analyst
+S01561,Commerce,2025,5,5.97,Business Analyst
+S01562,Commerce,2025,7,8.11,Data Analyst
+S01563,Commerce,2025,8,8.21,Business Analyst
+S01564,Commerce,2025,5,7.67,Business Analyst
+S01565,Commerce,2025,6,6.85,Business Analyst
+S01566,Commerce,2025,8,7.15,Business Analyst
+S01567,Commerce,2025,6,9.97,Business Analyst
+S01568,Commerce,2025,6,7.51,Business Analyst
+S01569,Commerce,2025,6,6.11,Business Analyst
+S01570,Commerce,2025,7,7.76,Business Analyst
+S01571,Commerce,2025,7,6.73,Business Analyst
+S01572,Commerce,2025,5,7.15,Business Analyst
+S01573,Commerce,2025,5,8.05,Business Analyst
+S01574,Commerce,2025,6,7.6,Business Analyst
+S01575,Commerce,2025,8,5.89,Business Analyst
+S01576,Commerce,2025,8,7.73,Business Analyst
+S01577,Commerce,2025,5,5.7,Business Analyst
+S01578,Commerce,2025,6,9.03,Data Analyst
+S01579,Commerce,2025,8,8.3,Business Analyst
+S01580,Commerce,2025,5,6.68,Business Analyst
+S01581,Commerce,2025,6,6.32,Data Analyst
+S01582,Computer Science,2026,8,6.6,Software Developer
+S01583,Computer Science,2026,7,8.21,Data Scientist
+S01584,Computer Science,2026,7,6.68,Software Developer
+S01585,Computer Science,2026,7,6.96,Software Developer
+S01586,Computer Science,2026,7,7.36,Software Developer
+S01587,Computer Science,2026,8,5.58,Software Developer
+S01588,Computer Science,2026,5,8.5,Data Scientist
+S01589,Computer Science,2026,7,8.31,Software Developer
+S01590,Computer Science,2026,7,8.63,Software Developer
+S01591,Computer Science,2026,6,9.06,Software Developer
+S01592,Computer Science,2026,6,7.62,Software Developer
+S01593,Computer Science,2026,5,7.1,Software Developer
+S01594,Computer Science,2026,7,7.95,Data Scientist
+S01595,Computer Science,2026,7,6.58,Software Developer
+S01596,Computer Science,2026,6,5.44,Software Developer
+S01597,Computer Science,2026,7,8.87,Data Scientist
+S01598,Computer Science,2026,6,7.25,Data Scientist
+S01599,Computer Science,2026,8,8.22,Software Developer
+S01600,Computer Science,2026,5,6.52,Software Developer
+S01601,Computer Science,2026,5,7.57,Software Developer
+S01602,Computer Science,2026,7,8.85,Data Scientist
+S01603,Computer Science,2026,7,7.39,Software Developer
+S01604,Computer Science,2026,6,7.05,Data Scientist
+S01605,Computer Science,2026,5,6.17,Software Developer
+S01606,Computer Science,2026,8,6.31,Data Scientist
+S01607,Computer Science,2026,7,8.99,Software Developer
+S01608,Computer Science,2026,8,6.8,Data Scientist
+S01609,Computer Science,2026,7,8.14,Software Developer
+S01610,Computer Science,2026,7,9.09,Software Developer
+S01611,Computer Science,2026,5,7.22,Software Developer
+S01612,Computer Science,2026,8,7.66,Data Scientist
+S01613,Computer Science,2026,7,8.01,Data Scientist
+S01614,Computer Science,2026,7,7.1,Software Developer
+S01615,Computer Science,2026,8,7.73,Software Developer
+S01616,Computer Science,2026,7,7.01,Software Developer
+S01617,Computer Science,2026,7,7.57,Software Developer
+S01618,Computer Science,2026,7,6.62,Software Developer
+S01619,Computer Science,2026,5,9.25,Software Developer
+S01620,Computer Science,2026,5,6.75,Software Developer
+S01621,Computer Science,2026,8,7.44,Software Developer
+S01622,Computer Science,2026,6,6.76,Software Developer
+S01623,Computer Science,2026,7,7.51,Software Developer
+S01624,Computer Science,2026,7,8.97,Software Developer
+S01625,Computer Science,2026,5,7.99,Software Developer
+S01626,Computer Science,2026,8,5.99,Software Developer
+S01627,Computer Science,2026,5,7.77,Software Developer
+S01628,Computer Science,2026,6,7.43,Data Scientist
+S01629,Computer Science,2026,5,7.34,Software Developer
+S01630,Computer Science,2026,6,6.47,Data Scientist
+S01631,Computer Science,2026,6,8.0,Data Scientist
+S01632,Computer Science,2026,7,7.45,Data Scientist
+S01633,Computer Science,2026,5,8.18,Software Developer
+S01634,Computer Science,2026,7,7.55,Software Developer
+S01635,Computer Science,2026,5,7.76,Software Developer
+S01636,Computer Science,2026,7,8.38,Software Developer
+S01637,Computer Science,2026,6,7.61,Data Scientist
+S01638,Computer Science,2026,7,8.77,Data Scientist
+S01639,Computer Science,2026,6,7.16,Data Scientist
+S01640,Computer Science,2026,8,8.58,Software Developer
+S01641,Computer Science,2026,5,8.28,Software Developer
+S01642,Computer Science,2026,6,6.96,Data Scientist
+S01643,Computer Science,2026,7,8.63,Software Developer
+S01644,Computer Science,2026,7,7.9,Software Developer
+S01645,Computer Science,2026,7,7.81,Software Developer
+S01646,Computer Science,2026,5,7.65,Software Developer
+S01647,Computer Science,2026,6,6.51,Software Developer
+S01648,Computer Science,2026,7,7.35,Data Scientist
+S01649,Computer Science,2026,7,8.75,Software Developer
+S01650,Computer Science,2026,5,7.2,Data Scientist
+S01651,Computer Science,2026,5,5.0,Software Developer
+S01652,Computer Science,2026,6,7.48,Software Developer
+S01653,Computer Science,2026,5,8.56,Software Developer
+S01654,Computer Science,2026,6,7.03,Software Developer
+S01655,Computer Science,2026,5,7.4,Software Developer
+S01656,Computer Science,2026,5,7.51,Software Developer
+S01657,Computer Science,2026,6,6.77,Software Developer
+S01658,Computer Science,2026,5,8.0,Software Developer
+S01659,Computer Science,2026,6,7.64,Software Developer
+S01660,Computer Science,2026,7,8.51,Software Developer
+S01661,Computer Science,2026,6,7.17,Data Scientist
+S01662,Computer Science,2026,5,8.6,Software Developer
+S01663,Computer Science,2026,6,7.38,Software Developer
+S01664,Computer Science,2026,8,6.94,Software Developer
+S01665,Computer Science,2026,8,7.83,Data Scientist
+S01666,Computer Science,2026,6,5.75,Data Scientist
+S01667,Computer Science,2026,7,7.18,Data Scientist
+S01668,Computer Science,2026,6,7.82,Software Developer
+S01669,Computer Science,2026,8,5.96,Software Developer
+S01670,Computer Science,2026,7,6.66,Data Scientist
+S01671,Computer Science,2026,6,7.8,Data Scientist
+S01672,Computer Science,2026,7,7.19,Data Scientist
+S01673,Computer Science,2026,5,6.95,Software Developer
+S01674,Computer Science,2026,5,7.11,Data Scientist
+S01675,Computer Science,2026,5,7.05,Software Developer
+S01676,Computer Science,2026,5,7.79,Software Developer
+S01677,Computer Science,2026,5,5.15,Software Developer
+S01678,Computer Science,2026,6,8.22,Software Developer
+S01679,Computer Science,2026,6,8.38,Data Scientist
+S01680,Computer Science,2026,7,5.84,Software Developer
+S01681,Computer Science,2026,5,7.19,Data Scientist
+S01682,Computer Science,2026,7,8.51,Software Developer
+S01683,Computer Science,2026,7,9.24,Data Scientist
+S01684,Computer Science,2026,7,7.81,Software Developer
+S01685,Computer Science,2026,8,7.32,Software Developer
+S01686,Computer Science,2026,7,8.84,Software Developer
+S01687,Computer Science,2026,8,8.02,Data Scientist
+S01688,Computer Science,2026,5,6.5,Software Developer
+S01689,Computer Science,2026,5,8.11,Data Scientist
+S01690,Computer Science,2026,7,6.17,Software Developer
+S01691,Computer Science,2026,8,7.01,Software Developer
+S01692,Computer Science,2026,5,8.08,Data Scientist
+S01693,Data Science,2026,6,6.58,Data Scientist
+S01694,Data Science,2026,7,8.19,Data Analyst
+S01695,Data Science,2026,8,6.13,Data Scientist
+S01696,Data Science,2026,8,7.54,Data Analyst
+S01697,Data Science,2026,6,5.42,Data Scientist
+S01698,Data Science,2026,7,5.6,Data Analyst
+S01699,Data Science,2026,7,6.18,Data Scientist
+S01700,Data Science,2026,8,7.94,Data Scientist
+S01701,Data Science,2026,7,7.76,Data Scientist
+S01702,Data Science,2026,8,7.14,Data Scientist
+S01703,Data Science,2026,8,6.9,Data Scientist
+S01704,Data Science,2026,6,7.25,Data Scientist
+S01705,Data Science,2026,6,6.3,Data Analyst
+S01706,Data Science,2026,5,7.69,Data Analyst
+S01707,Data Science,2026,5,6.24,Data Analyst
+S01708,Data Science,2026,8,7.8,Data Scientist
+S01709,Data Science,2026,7,7.92,Data Analyst
+S01710,Data Science,2026,5,7.92,Data Analyst
+S01711,Data Science,2026,5,6.97,Data Analyst
+S01712,Data Science,2026,8,7.34,Data Analyst
+S01713,Data Science,2026,7,7.84,Data Scientist
+S01714,Data Science,2026,6,6.16,Data Scientist
+S01715,Data Science,2026,8,6.28,Data Scientist
+S01716,Data Science,2026,6,7.56,Data Scientist
+S01717,Data Science,2026,6,6.63,Data Scientist
+S01718,Data Science,2026,8,6.57,Data Analyst
+S01719,Data Science,2026,7,8.05,Data Scientist
+S01720,Data Science,2026,6,8.24,Data Scientist
+S01721,Data Science,2026,8,9.9,Data Scientist
+S01722,Data Science,2026,6,7.7,Data Analyst
+S01723,Data Science,2026,5,7.57,Data Scientist
+S01724,Data Science,2026,8,7.94,Data Analyst
+S01725,Data Science,2026,8,6.97,Data Scientist
+S01726,Data Science,2026,7,6.5,Data Scientist
+S01727,Data Science,2026,5,8.35,Data Analyst
+S01728,Data Science,2026,5,9.93,Data Analyst
+S01729,Data Science,2026,7,7.95,Data Scientist
+S01730,Data Science,2026,5,6.89,Data Analyst
+S01731,Data Science,2026,7,6.63,Data Scientist
+S01732,Data Science,2026,8,7.03,Data Analyst
+S01733,Data Science,2026,5,9.39,Data Analyst
+S01734,Data Science,2026,7,7.98,Data Analyst
+S01735,Data Science,2026,8,7.98,Data Analyst
+S01736,Data Science,2026,8,6.83,Data Analyst
+S01737,Data Science,2026,7,6.91,Data Analyst
+S01738,Data Science,2026,5,7.48,Data Scientist
+S01739,Data Science,2026,5,6.29,Data Analyst
+S01740,Data Science,2026,7,9.55,Data Analyst
+S01741,Data Science,2026,8,7.97,Data Scientist
+S01742,Data Science,2026,5,7.06,Data Analyst
+S01743,Data Science,2026,5,8.66,Data Scientist
+S01744,Data Science,2026,7,7.16,Data Scientist
+S01745,Data Science,2026,5,6.37,Data Scientist
+S01746,Data Science,2026,6,6.28,Data Scientist
+S01747,Data Science,2026,6,7.85,Data Scientist
+S01748,Data Science,2026,7,8.61,Data Scientist
+S01749,Data Science,2026,6,7.58,Data Scientist
+S01750,Data Science,2026,5,7.22,Data Scientist
+S01751,Data Science,2026,8,7.75,Data Scientist
+S01752,Data Science,2026,6,7.69,Data Analyst
+S01753,Data Science,2026,7,8.75,Data Scientist
+S01754,Data Science,2026,8,8.75,Data Scientist
+S01755,Data Science,2026,8,8.52,Data Analyst
+S01756,Data Science,2026,8,7.43,Data Scientist
+S01757,Data Science,2026,5,7.95,Data Scientist
+S01758,Data Science,2026,5,6.69,Data Scientist
+S01759,Data Science,2026,5,8.45,Data Analyst
+S01760,Data Science,2026,8,7.31,Data Analyst
+S01761,Data Science,2026,8,6.95,Data Analyst
+S01762,Data Science,2026,5,5.55,Data Scientist
+S01763,Data Science,2026,7,5.77,Data Analyst
+S01764,Data Science,2026,7,6.37,Data Scientist
+S01765,Data Science,2026,8,5.95,Data Analyst
+S01766,Data Science,2026,7,9.43,Data Scientist
+S01767,Data Science,2026,6,6.75,Data Scientist
+S01768,Data Science,2026,7,8.76,Data Analyst
+S01769,Data Science,2026,6,6.74,Data Scientist
+S01770,Data Science,2026,7,7.36,Data Analyst
+S01771,Data Science,2026,6,7.79,Data Scientist
+S01772,Data Science,2026,8,7.17,Data Scientist
+S01773,Data Science,2026,7,7.92,Data Analyst
+S01774,Data Science,2026,5,9.44,Data Scientist
+S01775,Data Science,2026,6,8.25,Data Scientist
+S01776,Data Science,2026,5,7.01,Data Scientist
+S01777,Data Science,2026,6,5.98,Data Scientist
+S01778,Data Science,2026,6,7.41,Data Analyst
+S01779,Data Science,2026,6,5.44,Data Analyst
+S01780,Data Science,2026,5,7.06,Data Analyst
+S01781,Data Science,2026,7,7.01,Data Scientist
+S01782,Data Science,2026,7,8.34,Data Analyst
+S01783,Data Science,2026,5,7.36,Data Analyst
+S01784,Data Science,2026,6,5.34,Data Scientist
+S01785,Data Science,2026,6,9.73,Data Analyst
+S01786,Electronics,2026,8,7.08,Core Engineer
+S01787,Electronics,2026,5,7.58,Software Developer
+S01788,Electronics,2026,7,6.77,Core Engineer
+S01789,Electronics,2026,7,8.92,Core Engineer
+S01790,Electronics,2026,5,7.27,Software Developer
+S01791,Electronics,2026,5,8.64,Core Engineer
+S01792,Electronics,2026,5,8.19,Core Engineer
+S01793,Electronics,2026,7,8.5,Core Engineer
+S01794,Electronics,2026,6,6.45,Software Developer
+S01795,Electronics,2026,5,8.33,Core Engineer
+S01796,Electronics,2026,7,5.84,Core Engineer
+S01797,Electronics,2026,5,7.82,Software Developer
+S01798,Electronics,2026,8,7.99,Core Engineer
+S01799,Electronics,2026,5,7.44,Software Developer
+S01800,Electronics,2026,6,7.09,Core Engineer
+S01801,Electronics,2026,5,8.25,Software Developer
+S01802,Electronics,2026,8,6.64,Core Engineer
+S01803,Electronics,2026,5,7.0,Core Engineer
+S01804,Electronics,2026,6,7.68,Core Engineer
+S01805,Electronics,2026,5,8.13,Core Engineer
+S01806,Electronics,2026,7,6.81,Core Engineer
+S01807,Electronics,2026,5,9.4,Software Developer
+S01808,Electronics,2026,5,6.52,Core Engineer
+S01809,Electronics,2026,7,7.14,Core Engineer
+S01810,Electronics,2026,5,6.3,Software Developer
+S01811,Electronics,2026,5,6.64,Software Developer
+S01812,Electronics,2026,6,8.49,Software Developer
+S01813,Electronics,2026,5,5.77,Software Developer
+S01814,Electronics,2026,7,8.4,Core Engineer
+S01815,Electronics,2026,6,6.95,Software Developer
+S01816,Electronics,2026,6,6.69,Core Engineer
+S01817,Electronics,2026,6,8.42,Software Developer
+S01818,Electronics,2026,6,7.8,Core Engineer
+S01819,Electronics,2026,7,5.94,Core Engineer
+S01820,Electronics,2026,8,7.08,Core Engineer
+S01821,Electronics,2026,6,7.04,Core Engineer
+S01822,Electronics,2026,7,6.93,Core Engineer
+S01823,Electronics,2026,8,6.28,Software Developer
+S01824,Electronics,2026,8,6.8,Core Engineer
+S01825,Electronics,2026,5,6.76,Core Engineer
+S01826,Electronics,2026,8,6.77,Core Engineer
+S01827,Electronics,2026,7,7.62,Core Engineer
+S01828,Electronics,2026,8,5.62,Core Engineer
+S01829,Electronics,2026,8,9.67,Core Engineer
+S01830,Electronics,2026,5,8.14,Core Engineer
+S01831,Electronics,2026,5,8.68,Software Developer
+S01832,Electronics,2026,7,7.85,Software Developer
+S01833,Electronics,2026,5,8.52,Core Engineer
+S01834,Electronics,2026,6,7.78,Core Engineer
+S01835,Electronics,2026,6,8.0,Core Engineer
+S01836,Electronics,2026,5,8.11,Core Engineer
+S01837,Electronics,2026,7,6.88,Software Developer
+S01838,Electronics,2026,8,7.35,Core Engineer
+S01839,Electronics,2026,5,7.63,Core Engineer
+S01840,Electronics,2026,7,6.93,Core Engineer
+S01841,Electronics,2026,5,6.31,Software Developer
+S01842,Electronics,2026,6,8.28,Software Developer
+S01843,Electronics,2026,7,6.91,Core Engineer
+S01844,Electronics,2026,8,6.55,Core Engineer
+S01845,Electronics,2026,5,8.07,Core Engineer
+S01846,Electronics,2026,6,7.66,Software Developer
+S01847,Electronics,2026,5,6.21,Software Developer
+S01848,Electronics,2026,8,7.14,Core Engineer
+S01849,Electronics,2026,8,7.81,Core Engineer
+S01850,Electronics,2026,5,6.53,Core Engineer
+S01851,Electronics,2026,5,6.29,Software Developer
+S01852,Electronics,2026,6,7.86,Core Engineer
+S01853,Electronics,2026,7,8.45,Core Engineer
+S01854,Electronics,2026,8,6.04,Core Engineer
+S01855,Electronics,2026,7,7.72,Core Engineer
+S01856,Electronics,2026,6,7.93,Software Developer
+S01857,Electronics,2026,6,7.76,Core Engineer
+S01858,Electronics,2026,7,6.44,Software Developer
+S01859,Mechanical,2026,7,6.08,Core Engineer
+S01860,Mechanical,2026,6,7.9,Core Engineer
+S01861,Mechanical,2026,6,7.11,Core Engineer
+S01862,Mechanical,2026,7,7.61,Core Engineer
+S01863,Mechanical,2026,8,7.66,Core Engineer
+S01864,Mechanical,2026,7,5.44,Core Engineer
+S01865,Mechanical,2026,5,7.0,Core Engineer
+S01866,Mechanical,2026,7,8.5,Core Engineer
+S01867,Mechanical,2026,7,7.7,Core Engineer
+S01868,Mechanical,2026,7,8.15,Core Engineer
+S01869,Mechanical,2026,7,7.82,Core Engineer
+S01870,Mechanical,2026,7,6.76,Core Engineer
+S01871,Mechanical,2026,8,7.14,Core Engineer
+S01872,Mechanical,2026,8,6.99,Core Engineer
+S01873,Mechanical,2026,8,7.88,Core Engineer
+S01874,Mechanical,2026,6,8.04,Core Engineer
+S01875,Mechanical,2026,5,7.34,Core Engineer
+S01876,Mechanical,2026,5,7.99,Core Engineer
+S01877,Mechanical,2026,7,6.62,Core Engineer
+S01878,Mechanical,2026,8,6.0,Core Engineer
+S01879,Mechanical,2026,8,7.72,Core Engineer
+S01880,Mechanical,2026,8,7.8,Core Engineer
+S01881,Mechanical,2026,5,6.24,Core Engineer
+S01882,Mechanical,2026,5,6.65,Core Engineer
+S01883,Mechanical,2026,5,6.12,Core Engineer
+S01884,Mechanical,2026,6,7.52,Core Engineer
+S01885,Mechanical,2026,5,8.37,Core Engineer
+S01886,Mechanical,2026,8,6.5,Core Engineer
+S01887,Mechanical,2026,8,6.04,Core Engineer
+S01888,Mechanical,2026,5,7.45,Core Engineer
+S01889,Mechanical,2026,5,7.21,Core Engineer
+S01890,Mechanical,2026,6,7.19,Core Engineer
+S01891,Mechanical,2026,5,7.56,Core Engineer
+S01892,Mechanical,2026,6,6.18,Core Engineer
+S01893,Mechanical,2026,8,7.43,Core Engineer
+S01894,Mechanical,2026,8,8.25,Core Engineer
+S01895,Mechanical,2026,6,7.21,Core Engineer
+S01896,Mechanical,2026,7,7.98,Core Engineer
+S01897,Mechanical,2026,7,6.69,Core Engineer
+S01898,Mechanical,2026,6,7.8,Core Engineer
+S01899,Mechanical,2026,7,7.61,Core Engineer
+S01900,Mechanical,2026,6,7.16,Core Engineer
+S01901,Mechanical,2026,7,6.63,Core Engineer
+S01902,Mechanical,2026,8,7.63,Core Engineer
+S01903,Mechanical,2026,5,8.03,Core Engineer
+S01904,Mechanical,2026,7,7.43,Core Engineer
+S01905,Mechanical,2026,5,8.46,Core Engineer
+S01906,Mechanical,2026,7,6.19,Core Engineer
+S01907,Mechanical,2026,8,7.11,Core Engineer
+S01908,Mechanical,2026,7,6.45,Core Engineer
+S01909,Mechanical,2026,5,8.06,Core Engineer
+S01910,Mechanical,2026,5,9.13,Core Engineer
+S01911,Mechanical,2026,7,8.37,Core Engineer
+S01912,Mechanical,2026,8,7.33,Core Engineer
+S01913,Mechanical,2026,6,8.22,Core Engineer
+S01914,Mechanical,2026,8,8.28,Core Engineer
+S01915,Mechanical,2026,7,8.81,Core Engineer
+S01916,Mechanical,2026,8,8.54,Core Engineer
+S01917,Mechanical,2026,6,7.65,Core Engineer
+S01918,Mechanical,2026,5,6.91,Core Engineer
+S01919,Mechanical,2026,5,5.74,Core Engineer
+S01920,Mechanical,2026,5,6.75,Core Engineer
+S01921,Mechanical,2026,8,8.98,Core Engineer
+S01922,Business Admin,2026,8,7.6,Data Analyst
+S01923,Business Admin,2026,8,6.34,Data Analyst
+S01924,Business Admin,2026,6,8.38,Business Analyst
+S01925,Business Admin,2026,8,5.0,Business Analyst
+S01926,Business Admin,2026,5,8.19,Business Analyst
+S01927,Business Admin,2026,7,6.23,Business Analyst
+S01928,Business Admin,2026,8,7.15,Data Analyst
+S01929,Business Admin,2026,6,7.21,Business Analyst
+S01930,Business Admin,2026,7,6.5,Business Analyst
+S01931,Business Admin,2026,6,5.14,Business Analyst
+S01932,Business Admin,2026,8,7.91,Data Analyst
+S01933,Business Admin,2026,6,7.72,Business Analyst
+S01934,Business Admin,2026,8,7.23,Business Analyst
+S01935,Business Admin,2026,5,7.73,Data Analyst
+S01936,Business Admin,2026,5,7.12,Business Analyst
+S01937,Business Admin,2026,7,6.82,Data Analyst
+S01938,Business Admin,2026,8,7.64,Business Analyst
+S01939,Business Admin,2026,5,6.9,Business Analyst
+S01940,Business Admin,2026,5,6.46,Business Analyst
+S01941,Business Admin,2026,7,8.8,Business Analyst
+S01942,Business Admin,2026,5,10.0,Data Analyst
+S01943,Business Admin,2026,7,7.03,Data Analyst
+S01944,Business Admin,2026,8,9.05,Business Analyst
+S01945,Business Admin,2026,5,6.6,Business Analyst
+S01946,Business Admin,2026,6,7.31,Business Analyst
+S01947,Business Admin,2026,7,6.51,Business Analyst
+S01948,Business Admin,2026,6,6.66,Business Analyst
+S01949,Business Admin,2026,6,7.79,Business Analyst
+S01950,Business Admin,2026,8,6.64,Business Analyst
+S01951,Business Admin,2026,5,6.94,Business Analyst
+S01952,Business Admin,2026,7,6.87,Business Analyst
+S01953,Business Admin,2026,7,8.08,Business Analyst
+S01954,Business Admin,2026,8,7.97,Data Analyst
+S01955,Business Admin,2026,6,7.17,Data Analyst
+S01956,Business Admin,2026,6,9.2,Business Analyst
+S01957,Business Admin,2026,5,8.75,Data Analyst
+S01958,Business Admin,2026,5,7.83,Business Analyst
+S01959,Business Admin,2026,8,6.83,Data Analyst
+S01960,Business Admin,2026,5,6.81,Business Analyst
+S01961,Business Admin,2026,7,8.63,Business Analyst
+S01962,Business Admin,2026,7,6.86,Business Analyst
+S01963,Business Admin,2026,7,7.59,Data Analyst
+S01964,Business Admin,2026,8,7.2,Business Analyst
+S01965,Business Admin,2026,7,7.66,Data Analyst
+S01966,Business Admin,2026,7,6.94,Business Analyst
+S01967,Business Admin,2026,6,6.61,Data Analyst
+S01968,Business Admin,2026,6,5.76,Business Analyst
+S01969,Business Admin,2026,6,7.51,Business Analyst
+S01970,Business Admin,2026,8,6.96,Data Analyst
+S01971,Business Admin,2026,5,7.44,Data Analyst
+S01972,Business Admin,2026,5,7.57,Business Analyst
+S01973,Business Admin,2026,6,6.93,Data Analyst
+S01974,Business Admin,2026,6,6.28,Business Analyst
+S01975,Business Admin,2026,8,7.62,Data Analyst
+S01976,Business Admin,2026,6,7.34,Business Analyst
+S01977,Business Admin,2026,7,5.98,Business Analyst
+S01978,Business Admin,2026,5,7.19,Business Analyst
+S01979,Business Admin,2026,6,7.95,Business Analyst
+S01980,Business Admin,2026,6,6.41,Data Analyst
+S01981,Business Admin,2026,7,7.2,Business Analyst
+S01982,Business Admin,2026,7,6.36,Business Analyst
+S01983,Business Admin,2026,7,8.07,Business Analyst
+S01984,Business Admin,2026,8,8.09,Data Analyst
+S01985,Business Admin,2026,6,9.17,Business Analyst
+S01986,Business Admin,2026,5,8.21,Business Analyst
+S01987,Business Admin,2026,5,6.24,Business Analyst
+S01988,Business Admin,2026,8,7.3,Data Analyst
+S01989,Business Admin,2026,5,8.5,Business Analyst
+S01990,Business Admin,2026,5,8.23,Business Analyst
+S01991,Business Admin,2026,7,8.01,Business Analyst
+S01992,Business Admin,2026,7,7.95,Business Analyst
+S01993,Business Admin,2026,6,5.88,Business Analyst
+S01994,Business Admin,2026,6,7.88,Business Analyst
+S01995,Business Admin,2026,8,7.18,Data Analyst
+S01996,Business Admin,2026,8,8.01,Business Analyst
+S01997,Business Admin,2026,8,8.01,Business Analyst
+S01998,Business Admin,2026,7,6.86,Business Analyst
+S01999,Business Admin,2026,6,6.91,Data Analyst
+S02000,Business Admin,2026,7,7.58,Business Analyst
+S02001,Business Admin,2026,6,6.47,Data Analyst
+S02002,Business Admin,2026,6,7.77,Business Analyst
+S02003,Business Admin,2026,7,7.51,Business Analyst
+S02004,Business Admin,2026,8,6.43,Data Analyst
+S02005,Business Admin,2026,7,5.95,Business Analyst
+S02006,Business Admin,2026,8,7.7,Business Analyst
+S02007,Business Admin,2026,8,8.29,Business Analyst
+S02008,Business Admin,2026,5,6.65,Business Analyst
+S02009,Business Admin,2026,6,5.65,Business Analyst
+S02010,Business Admin,2026,6,7.86,Business Analyst
+S02011,Business Admin,2026,6,7.38,Business Analyst
+S02012,Business Admin,2026,8,7.93,Business Analyst
+S02013,Business Admin,2026,6,7.26,Data Analyst
+S02014,Business Admin,2026,7,7.01,Business Analyst
+S02015,Commerce,2026,6,7.59,Business Analyst
+S02016,Commerce,2026,6,7.78,Business Analyst
+S02017,Commerce,2026,8,8.04,Business Analyst
+S02018,Commerce,2026,8,8.31,Business Analyst
+S02019,Commerce,2026,5,7.47,Business Analyst
+S02020,Commerce,2026,6,6.94,Business Analyst
+S02021,Commerce,2026,7,5.95,Data Analyst
+S02022,Commerce,2026,6,8.76,Data Analyst
+S02023,Commerce,2026,5,9.51,Business Analyst
+S02024,Commerce,2026,8,7.66,Data Analyst
+S02025,Commerce,2026,6,8.51,Business Analyst
+S02026,Commerce,2026,6,6.62,Data Analyst
+S02027,Commerce,2026,5,5.0,Business Analyst
+S02028,Commerce,2026,6,6.16,Business Analyst
+S02029,Commerce,2026,6,6.62,Business Analyst
+S02030,Commerce,2026,7,8.46,Business Analyst
+S02031,Commerce,2026,8,7.57,Business Analyst
+S02032,Commerce,2026,7,7.39,Business Analyst
+S02033,Commerce,2026,5,6.53,Business Analyst
+S02034,Commerce,2026,5,7.35,Business Analyst
+S02035,Commerce,2026,5,8.29,Business Analyst
+S02036,Commerce,2026,7,6.39,Business Analyst
+S02037,Commerce,2026,8,7.43,Business Analyst
+S02038,Commerce,2026,6,5.98,Business Analyst
+S02039,Commerce,2026,6,8.43,Data Analyst
+S02040,Commerce,2026,5,6.9,Business Analyst
+S02041,Commerce,2026,5,6.72,Business Analyst
+S02042,Commerce,2026,7,6.54,Data Analyst
+S02043,Commerce,2026,5,7.13,Business Analyst
+S02044,Commerce,2026,8,7.02,Business Analyst
+S02045,Commerce,2026,8,5.48,Data Analyst
+S02046,Commerce,2026,7,5.81,Business Analyst
+S02047,Commerce,2026,7,9.05,Business Analyst
+S02048,Commerce,2026,7,8.02,Business Analyst
+S02049,Commerce,2026,5,7.01,Business Analyst
+S02050,Commerce,2026,5,8.05,Data Analyst
+S02051,Commerce,2026,5,8.88,Data Analyst
+S02052,Commerce,2026,5,9.23,Business Analyst
+S02053,Commerce,2026,5,8.52,Business Analyst
+S02054,Commerce,2026,7,7.73,Business Analyst
+S02055,Commerce,2026,6,6.35,Business Analyst
+S02056,Commerce,2026,7,7.97,Business Analyst
+S02057,Commerce,2026,6,6.46,Data Analyst
+S02058,Commerce,2026,6,8.79,Business Analyst
+S02059,Commerce,2026,7,6.86,Business Analyst
+S02060,Commerce,2026,5,6.72,Business Analyst
+S02061,Commerce,2026,7,8.77,Business Analyst
+S02062,Commerce,2026,8,8.32,Business Analyst
+S02063,Commerce,2026,6,6.53,Business Analyst
+S02064,Commerce,2026,6,6.58,Business Analyst
+S02065,Commerce,2026,6,6.93,Business Analyst
+S02066,Commerce,2026,6,7.68,Business Analyst
+S02067,Commerce,2026,8,6.12,Business Analyst
+S02068,Commerce,2026,6,7.29,Data Analyst
+S02069,Commerce,2026,7,7.05,Business Analyst
+S02070,Commerce,2026,8,6.19,Business Analyst
+S02071,Commerce,2026,5,8.14,Business Analyst
+S02072,Commerce,2026,7,9.26,Business Analyst
+S02073,Commerce,2026,8,6.7,Business Analyst
+S02074,Commerce,2026,8,6.36,Business Analyst
+S02075,Commerce,2026,5,8.35,Business Analyst
+S02076,Commerce,2026,5,6.95,Business Analyst
+S02077,Commerce,2026,7,6.97,Business Analyst
+S02078,Commerce,2026,5,8.75,Data Analyst
+S02079,Commerce,2026,6,6.41,Business Analyst
+S02080,Commerce,2026,8,8.55,Business Analyst
+S02081,Commerce,2026,8,7.9,Business Analyst
+S02082,Commerce,2026,6,5.65,Business Analyst
+S02083,Commerce,2026,7,7.39,Business Analyst
+S02084,Commerce,2026,6,8.2,Data Analyst
+S02085,Commerce,2026,5,8.02,Data Analyst
+S02086,Commerce,2026,6,7.81,Business Analyst
+S02087,Commerce,2026,6,8.74,Business Analyst
+S02088,Commerce,2026,8,6.54,Business Analyst
+S02089,Commerce,2026,8,7.95,Business Analyst
+S02090,Commerce,2026,5,9.43,Business Analyst
+S02091,Commerce,2026,6,8.24,Business Analyst
+S02092,Commerce,2026,6,8.68,Business Analyst
+S02093,Commerce,2026,6,8.2,Business Analyst
+S02094,Commerce,2026,8,7.89,Business Analyst
+S02095,Commerce,2026,6,7.0,Business Analyst
+S02096,Commerce,2026,5,7.66,Data Analyst
+S02097,Commerce,2026,8,7.32,Business Analyst
+S02098,Commerce,2026,8,8.33,Business Analyst
+S02099,Commerce,2026,6,5.4,Data Analyst
+S02100,Commerce,2026,8,8.6,Business Analyst
+S02101,Commerce,2026,8,6.89,Business Analyst
+S02102,Commerce,2026,6,7.86,Data Analyst
+S02103,Commerce,2026,7,7.07,Data Analyst
+S02104,Commerce,2026,6,5.61,Business Analyst
+S02105,Commerce,2026,7,6.54,Business Analyst
+S02106,Commerce,2026,8,7.34,Business Analyst
+S9001,Computer Science,2026,6,7.5,Data Analyst
+S9002,Computer Science,2026,6,7.5,Data Analyst

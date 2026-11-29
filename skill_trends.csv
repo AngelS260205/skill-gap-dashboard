@@ -1,0 +1,217 @@
+month,skill,job_postings
+2025-12,Python,286
+2026-01,Python,315
+2026-02,Python,342
+2026-03,Python,364
+2026-04,Python,363
+2026-05,Python,395
+2026-06,Python,446
+2026-07,Python,498
+2026-08,Python,509
+2026-09,Python,538
+2026-10,Python,555
+2026-11,Python,586
+2025-12,Java,272
+2026-01,Java,252
+2026-02,Java,273
+2026-03,Java,233
+2026-04,Java,252
+2026-05,Java,238
+2026-06,Java,243
+2026-07,Java,254
+2026-08,Java,258
+2026-09,Java,203
+2026-10,Java,239
+2026-11,Java,232
+2025-12,SQL,489
+2026-01,SQL,508
+2026-02,SQL,530
+2026-03,SQL,517
+2026-04,SQL,565
+2026-05,SQL,529
+2026-06,SQL,564
+2026-07,SQL,558
+2026-08,SQL,606
+2026-09,SQL,621
+2026-10,SQL,613
+2026-11,SQL,621
+2025-12,Excel,330
+2026-01,Excel,307
+2026-02,Excel,346
+2026-03,Excel,288
+2026-04,Excel,296
+2026-05,Excel,311
+2026-06,Excel,290
+2026-07,Excel,278
+2026-08,Excel,315
+2026-09,Excel,286
+2026-10,Excel,288
+2026-11,Excel,315
+2025-12,Power BI,344
+2026-01,Power BI,349
+2026-02,Power BI,365
+2026-03,Power BI,380
+2026-04,Power BI,393
+2026-05,Power BI,429
+2026-06,Power BI,433
+2026-07,Power BI,471
+2026-08,Power BI,498
+2026-09,Power BI,504
+2026-10,Power BI,492
+2026-11,Power BI,507
+2025-12,Statistics,247
+2026-01,Statistics,285
+2026-02,Statistics,287
+2026-03,Statistics,282
+2026-04,Statistics,296
+2026-05,Statistics,314
+2026-06,Statistics,301
+2026-07,Statistics,288
+2026-08,Statistics,304
+2026-09,Statistics,307
+2026-10,Statistics,339
+2026-11,Statistics,309
+2025-12,Machine Learning,319
+2026-01,Machine Learning,385
+2026-02,Machine Learning,381
+2026-03,Machine Learning,442
+2026-04,Machine Learning,460
+2026-05,Machine Learning,518
+2026-06,Machine Learning,547
+2026-07,Machine Learning,560
+2026-08,Machine Learning,626
+2026-09,Machine Learning,642
+2026-10,Machine Learning,675
+2026-11,Machine Learning,707
+2025-12,Git,260
+2026-01,Git,249
+2026-02,Git,257
+2026-03,Git,275
+2026-04,Git,266
+2026-05,Git,254
+2026-06,Git,278
+2026-07,Git,264
+2026-08,Git,300
+2026-09,Git,299
+2026-10,Git,274
+2026-11,Git,287
+2025-12,Docker,417
+2026-01,Docker,409
+2026-02,Docker,435
+2026-03,Docker,464
+2026-04,Docker,495
+2026-05,Docker,552
+2026-06,Docker,547
+2026-07,Docker,569
+2026-08,Docker,582
+2026-09,Docker,613
+2026-10,Docker,647
+2026-11,Docker,678
+2025-12,Cloud (AWS/Azure),371
+2026-01,Cloud (AWS/Azure),392
+2026-02,Cloud (AWS/Azure),457
+2026-03,Cloud (AWS/Azure),470
+2026-04,Cloud (AWS/Azure),492
+2026-05,Cloud (AWS/Azure),507
+2026-06,Cloud (AWS/Azure),531
+2026-07,Cloud (AWS/Azure),561
+2026-08,Cloud (AWS/Azure),575
+2026-09,Cloud (AWS/Azure),596
+2026-10,Cloud (AWS/Azure),635
+2026-11,Cloud (AWS/Azure),631
+2025-12,REST APIs,493
+2026-01,REST APIs,502
+2026-02,REST APIs,505
+2026-03,REST APIs,517
+2026-04,REST APIs,503
+2026-05,REST APIs,492
+2026-06,REST APIs,517
+2026-07,REST APIs,508
+2026-08,REST APIs,514
+2026-09,REST APIs,520
+2026-10,REST APIs,507
+2026-11,REST APIs,521
+2025-12,Financial Modelling,465
+2026-01,Financial Modelling,455
+2026-02,Financial Modelling,459
+2026-03,Financial Modelling,465
+2026-04,Financial Modelling,481
+2026-05,Financial Modelling,490
+2026-06,Financial Modelling,486
+2026-07,Financial Modelling,496
+2026-08,Financial Modelling,499
+2026-09,Financial Modelling,479
+2026-10,Financial Modelling,516
+2026-11,Financial Modelling,512
+2025-12,AutoCAD,389
+2026-01,AutoCAD,387
+2026-02,AutoCAD,409
+2026-03,AutoCAD,406
+2026-04,AutoCAD,404
+2026-05,AutoCAD,434
+2026-06,AutoCAD,435
+2026-07,AutoCAD,435
+2026-08,AutoCAD,432
+2026-09,AutoCAD,437
+2026-10,AutoCAD,434
+2026-11,AutoCAD,461
+2025-12,MATLAB,532
+2026-01,MATLAB,509
+2026-02,MATLAB,523
+2026-03,MATLAB,544
+2026-04,MATLAB,520
+2026-05,MATLAB,513
+2026-06,MATLAB,533
+2026-07,MATLAB,552
+2026-08,MATLAB,514
+2026-09,MATLAB,526
+2026-10,MATLAB,556
+2026-11,MATLAB,531
+2025-12,Embedded C,473
+2026-01,Embedded C,470
+2026-02,Embedded C,479
+2026-03,Embedded C,452
+2026-04,Embedded C,499
+2026-05,Embedded C,463
+2026-06,Embedded C,482
+2026-07,Embedded C,518
+2026-08,Embedded C,483
+2026-09,Embedded C,487
+2026-10,Embedded C,504
+2026-11,Embedded C,530
+2025-12,Communication,278
+2026-01,Communication,314
+2026-02,Communication,297
+2026-03,Communication,296
+2026-04,Communication,296
+2026-05,Communication,293
+2026-06,Communication,319
+2026-07,Communication,307
+2026-08,Communication,315
+2026-09,Communication,343
+2026-10,Communication,329
+2026-11,Communication,328
+2025-12,Problem Solving,216
+2026-01,Problem Solving,226
+2026-02,Problem Solving,235
+2026-03,Problem Solving,218
+2026-04,Problem Solving,235
+2026-05,Problem Solving,251
+2026-06,Problem Solving,264
+2026-07,Problem Solving,234
+2026-08,Problem Solving,258
+2026-09,Problem Solving,264
+2026-10,Problem Solving,246
+2026-11,Problem Solving,296
+2025-12,Teamwork,511
+2026-01,Teamwork,516
+2026-02,Teamwork,531
+2026-03,Teamwork,524
+2026-04,Teamwork,560
+2026-05,Teamwork,536
+2026-06,Teamwork,529
+2026-07,Teamwork,527
+2026-08,Teamwork,559
+2026-09,Teamwork,537
+2026-10,Teamwork,535
+2026-11,Teamwork,552

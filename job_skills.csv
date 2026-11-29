@@ -1,0 +1,39 @@
+role,skill,skill_category,demand_pct,importance
+Software Developer,Python,Programming,78,High
+Software Developer,Java,Programming,72,Medium
+Software Developer,SQL,Data & Analytics,70,Medium
+Software Developer,Git,Tools & Cloud,85,High
+Software Developer,REST APIs,Tools & Cloud,66,Medium
+Software Developer,Docker,Tools & Cloud,52,Low
+Software Developer,Cloud (AWS/Azure),Tools & Cloud,48,Low
+Software Developer,Problem Solving,Soft Skills,88,High
+Software Developer,Communication,Soft Skills,64,Medium
+Data Analyst,SQL,Data & Analytics,92,High
+Data Analyst,Excel,Data & Analytics,86,High
+Data Analyst,Power BI,Data & Analytics,78,High
+Data Analyst,Python,Programming,74,Medium
+Data Analyst,Statistics,Data & Analytics,68,Medium
+Data Analyst,Communication,Soft Skills,72,Medium
+Data Analyst,Problem Solving,Soft Skills,66,Medium
+Data Scientist,Python,Programming,94,High
+Data Scientist,Machine Learning,Data & Analytics,88,High
+Data Scientist,SQL,Data & Analytics,80,High
+Data Scientist,Statistics,Data & Analytics,82,High
+Data Scientist,Cloud (AWS/Azure),Tools & Cloud,52,Low
+Data Scientist,Git,Tools & Cloud,58,Medium
+Data Scientist,Docker,Tools & Cloud,40,Low
+Data Scientist,Communication,Soft Skills,60,Medium
+Data Scientist,Problem Solving,Soft Skills,70,Medium
+Business Analyst,Excel,Data & Analytics,90,High
+Business Analyst,SQL,Data & Analytics,70,Medium
+Business Analyst,Power BI,Data & Analytics,64,Medium
+Business Analyst,Communication,Soft Skills,88,High
+Business Analyst,Problem Solving,Soft Skills,76,High
+Business Analyst,Financial Modelling,Domain,52,Low
+Business Analyst,Statistics,Data & Analytics,44,Low
+Core Engineer,AutoCAD,Domain,72,Medium
+Core Engineer,MATLAB,Domain,66,Medium
+Core Engineer,Embedded C,Domain,60,Medium
+Core Engineer,Excel,Data & Analytics,50,Low
+Core Engineer,Problem Solving,Soft Skills,82,High
+Core Engineer,Communication,Soft Skills,58,Medium
